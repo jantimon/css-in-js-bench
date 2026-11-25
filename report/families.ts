@@ -75,8 +75,8 @@ export const FAMILIES: Family[] = [
   {
     group: "Plumeria",
     items: [
-      { tech: "plumeria", short: "classStyle" },
-      { tech: "plumeria-solid", short: "classStyle" },
+      { tech: "plumeria", short: "sx" },
+      { tech: "plumeria-solid", short: "sx" },
     ],
   },
   {

@@ -1,6 +1,6 @@
 {
   "name": "plumeria",
-  "description": "Plumeria (classStyle prop)",
+  "description": "Plumeria (sx prop)",
   "private": true,
   "type": "module",
   "bench": {

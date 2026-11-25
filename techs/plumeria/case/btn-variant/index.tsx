@@ -1,4 +1,4 @@
-// Plumeria — the variant/state button. Every branch is a `classStyle` array entry and
+// Plumeria — the variant/state button. Every branch is an `sx` array entry and
 // the compiler resolves the whole ladder at build time: right-wins, so the ghost/
 // secondary overrides beat the base and the inactive layer, and the element ships one
 // flat class list with no runtime merge. Default-exports a single-instance render(i)
@@ -45,7 +45,7 @@ interface P {
 
 const Button: FunctionComponent<P> = ({ $active, $fullWidth, $variant, children }) => (
   <button
-    classStyle={[
+    sx={[
       styles.btn,
       !$active && styles.inactive,
       $variant === "secondary" && styles.secondary,

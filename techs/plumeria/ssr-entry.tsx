@@ -1,5 +1,5 @@
 // Plumeria SSR entry — build-atomic family. css.create is compiled by the unplugin to
-// build-time atomic CSS, emitted as a sibling sheet, and the `classStyle` JSX prop is
+// build-time atomic CSS, emitted as a sibling sheet, and the `sx` JSX prop is
 // rewritten to a literal `className` — so this bundle contains no Plumeria runtime at all.
 // That sheet holds EVERY case's atomic rules (one build per tech), so renderCase slices it
 // to the classes THIS render used, giving per-case { html, css }. renderHtml is the

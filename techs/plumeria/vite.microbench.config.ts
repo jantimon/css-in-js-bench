@@ -1,5 +1,5 @@
 // Standalone microbench build for Plumeria (§4.2). The Plumeria unplugin compiles every
-// css.create({…}) to build-time atomic CSS and rewrites the `classStyle` JSX prop into a
+// css.create({…}) to build-time atomic CSS and rewrites the `sx` JSX prop into a
 // literal `className`, so nothing of the library survives into the SSR bundle. The emitted
 // stylesheet is consolidated (cssCodeSplit:false) so ssr-entry.tsx can read it back as the
 // `css` half of the { html, css } contract.
@@ -13,7 +13,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   root: here,
-  plugins: [react(), plumeria.vite({ styleProp: "classStyle" })],
+  plugins: [react(), plumeria.vite()],
   define: { "process.env.NODE_ENV": '"production"' },
   build: {
     outDir: "dist/microbench",

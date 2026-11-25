@@ -138,14 +138,14 @@ interface ITabProps {
 // aria-selected is written as an explicit string: React serializes a boolean attribute
 // value, Solid would emit the attribute bare.
 const Tab = (props: ITabProps) => (
-  <li role="presentation" classStyle={[styles.item, props.fullWidth && styles.itemFull]}>
+  <li role="presentation" sx={[styles.item, props.fullWidth && styles.itemFull]}>
     <button
       type="button"
       role="tab"
       disabled={props.disabled}
       aria-selected={props.isActive ? "true" : "false"}
       tabindex={props.isActive ? 0 : -1}
-      classStyle={[styles.tab, props.isActive ? styles.active : styles.inactive, props.fullWidth && styles.tabFull]}
+      sx={[styles.tab, props.isActive ? styles.active : styles.inactive, props.fullWidth && styles.tabFull]}
     >
       {props.children}
     </button>
@@ -157,13 +157,13 @@ interface ITabsProps {
 }
 
 const Tabs = (props: ITabsProps) => (
-  <ul role="tablist" onKeyDown={handleKeyDown} classStyle={styles.list}>
+  <ul role="tablist" onKeyDown={handleKeyDown} sx={styles.list}>
     {props.children}
   </ul>
 );
 
 const FullWidthTabs = (props: ITabsProps) => (
-  <ul role="tablist" onKeyDown={handleKeyDown} classStyle={styles.list}>
+  <ul role="tablist" onKeyDown={handleKeyDown} sx={styles.list}>
     {props.children}
   </ul>
 );
