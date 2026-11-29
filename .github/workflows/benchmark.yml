@@ -137,7 +137,7 @@ jobs:
         timeout-minutes: 1200 # 20h, leaves time for upload and commit
         run: |
           if [[ -z "$TECH" && -z "$CASE" ]]; then
-            # The full report build: clean → samples → backfill → wpd → verify → report.
+            # The full report build: clean → preflight → samples → backfill → wpd → verify → report.
             pnpm build --fresh
           else
             # A filtered run measures only the matching cells in both stages and is not

@@ -308,7 +308,17 @@ export async function verify({ quiet = false }: { quiet?: boolean } = {}): Promi
   return { ok, reports };
 }
 
-// CLI: `node ./verify.ts` (also imported by gen:samples at the end of a run).
+// Checks 1–2 alone, from result/snapshot.json: no browser, no WPD results, nothing written.
+export function verifyStatic(): boolean {
+  const snaps: Record<string, Snapshot> = JSON.parse(readFileSync(join(RESULT_DIR, "snapshot.json"), "utf8"));
+  const { reports, failed } = staticChecks(snaps);
+  for (const r of reports) for (const note of r.notes) console.log(`  ${r.caseId} ${note}`);
+  console.log(failed ? "✗ static verify FAILED" : "✓ static verify passed");
+  return !failed;
+}
+
+// CLI: `node ./verify.ts [--static]` (also imported by gen:samples at the end of a run).
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  if (process.argv.includes("--static")) process.exit(verifyStatic() ? 0 : 1);
   verify().then((r) => process.exit(r.ok ? 0 : 1));
 }
