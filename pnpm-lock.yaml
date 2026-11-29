@@ -19,6 +19,9 @@ catalogs:
       specifier: ^6.6.0
       version: 6.6.0
 
+patchedDependencies:
+  '@yak/solid@0.6.1': 02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f
+
 importers:
 
   .:
@@ -371,7 +374,7 @@ importers:
         version: 2.0.4(solid-js@2.0.4)
       '@yak/solid':
         specifier: 0.6.1
-        version: 0.6.1(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       solid-js:
         specifier: 2.0.4
         version: 2.0.4
@@ -387,7 +390,7 @@ importers:
         version: 2.0.4(solid-js@2.0.4)
       '@yak/solid':
         specifier: 0.6.1
-        version: 0.6.1(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       solid-js:
         specifier: 2.0.4
         version: 2.0.4
@@ -4731,7 +4734,7 @@ snapshots:
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  '@yak/solid@0.6.1(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@yak/solid@0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@babel/parser': 8.1.3
       '@solidjs/web': 2.0.4(solid-js@2.0.4)
