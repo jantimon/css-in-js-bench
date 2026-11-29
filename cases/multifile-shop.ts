@@ -6,17 +6,11 @@ import type { CaseMeta } from "../report/types";
 // primitive module contains a use site — the opposite of multifile-composition,
 // which moves declarations and use sites together and so keeps its folds.
 export default {
-  label: "A whole shop page — the same tiles, split across files",
+  label: "Shop page — split across files",
   group: "4-screens",
   n: 400,
   cardinality: "low",
   description:
-    "The EXACT product-grid workload — identical DOM, identical CSS, identical 400 tiles — laid out " +
-    "the way real code ships: the shared fragments in one module, the primitives split by role across " +
-    "several more, and every use site in index.tsx. A compiler can only replace a styled component " +
-    "with a plain tag when the declaration and the use site sit in the same module, so here it never " +
-    "can, and the shared fragments have to cross a module boundary to reach the components that use " +
-    "them. Runtime libraries do not care about file layout. The gap to product-grid is what the " +
-    "boundary costs.",
+    "The same 400 product cards as in “Shop page — 400 product cards” above, but split across several files. Build tools compile one file at a time, so some performance optimizations do not work across files. In a real project, developers rarely put all code into one file, so this example uses several files to show how each CSS approach performs.",
   note: "identical to product-grid except for the file layout",
 } satisfies CaseMeta;
