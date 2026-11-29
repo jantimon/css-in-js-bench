@@ -1,7 +1,7 @@
 // bench-strategy: same-as-tabs-multifile
 // Plumeria on Solid — multifile-composition. The tabs case with its styles and its
 // primitives split into parts.tsx: same DOM, same CSS, same 150 groups. What the case
-// prices is the file boundary: `classStyle` resolves to a literal class attribute here
+// prices is the file boundary: `sx` resolves to a literal class attribute here
 // the same way it does when the `css.create` it reads sits in the same module.
 import { Tab, Tabs, FullWidthTabs } from "./parts";
 

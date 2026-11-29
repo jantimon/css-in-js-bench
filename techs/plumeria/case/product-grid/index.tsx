@@ -1,4 +1,4 @@
-// Shared layers are composed at each element through `classStyle`. Plumeria nesting is
+// Shared layers are composed at each element through `sx`. Plumeria nesting is
 // one-directional, so conditional target sizes use `@media { "::before": { … } }`
 // rather than placing the media query inside the pseudo-selector.
 import React, { type FunctionComponent } from "react";
@@ -207,41 +207,41 @@ interface Product {
 }
 
 const Tile: FunctionComponent<{ p: Product }> = ({ p }) => (
-  <li classStyle={styles.card}>
-    <div classStyle={styles.imageWrap}>
-      <div aria-hidden="true" classStyle={styles.imagePlaceholder} />
+  <li sx={styles.card}>
+    <div sx={styles.imageWrap}>
+      <div aria-hidden="true" sx={styles.imagePlaceholder} />
       {p.discount > 0 && (
-        <span classStyle={[styles.badge, p.discount >= 30 && styles.badgeHigh]}>
-          <span classStyle={shared.srOnly}>Reduced by </span>-{p.discount}%
+        <span sx={[styles.badge, p.discount >= 30 && styles.badgeHigh]}>
+          <span sx={shared.srOnly}>Reduced by </span>-{p.discount}%
         </span>
       )}
       <button
         type="button"
         aria-pressed={p.wishlisted}
         aria-label={p.wishlisted ? "Remove from wishlist" : "Add to wishlist"}
-        classStyle={[styles.wishlist, shared.focusRing, shared.minTarget, p.wishlisted && styles.wishlistOn]}
+        sx={[styles.wishlist, shared.focusRing, shared.minTarget, p.wishlisted && styles.wishlistOn]}
       >
         <span aria-hidden="true">♥</span>
       </button>
     </div>
-    <h3 classStyle={styles.title}>{p.title}</h3>
-    <div role="img" aria-label={`Rated ${p.rating} out of 5`} classStyle={styles.rating}>
-      <div aria-hidden="true" classStyle={[styles.ratingFill, styles.fillW((p.rating / 5) * 100)]} />
+    <h3 sx={styles.title}>{p.title}</h3>
+    <div role="img" aria-label={`Rated ${p.rating} out of 5`} sx={styles.rating}>
+      <div aria-hidden="true" sx={[styles.ratingFill, styles.fillW((p.rating / 5) * 100)]} />
     </div>
-    <div classStyle={styles.priceRow}>
+    <div sx={styles.priceRow}>
       {p.discount > 0 && (
-        <span classStyle={styles.oldPrice}>
-          <span classStyle={shared.srOnly}>Was </span>${(p.price * (1 + p.discount / 100)).toFixed(2)}
+        <span sx={styles.oldPrice}>
+          <span sx={shared.srOnly}>Was </span>${(p.price * (1 + p.discount / 100)).toFixed(2)}
         </span>
       )}
-      <span classStyle={styles.nowPrice}>
-        {p.discount > 0 && <span classStyle={shared.srOnly}>Now </span>}${p.price.toFixed(2)}
+      <span sx={styles.nowPrice}>
+        {p.discount > 0 && <span sx={shared.srOnly}>Now </span>}${p.price.toFixed(2)}
       </span>
     </div>
     <button
       disabled={!p.inStock}
       aria-label={p.inStock ? `Add ${p.title} to cart` : `${p.title} is sold out`}
-      classStyle={[styles.addToCart, shared.focusRing, shared.minTarget, !p.inStock && styles.addToCartDisabled]}
+      sx={[styles.addToCart, shared.focusRing, shared.minTarget, !p.inStock && styles.addToCartDisabled]}
     >
       {p.inStock ? "Add to cart" : "Sold out"}
     </button>

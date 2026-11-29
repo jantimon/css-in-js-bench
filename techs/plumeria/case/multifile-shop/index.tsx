@@ -20,41 +20,41 @@ interface Product {
 }
 
 const Tile: FunctionComponent<{ p: Product }> = ({ p }) => (
-  <li classStyle={layoutStyles.card}>
-    <div classStyle={layoutStyles.imageWrap}>
-      <div aria-hidden="true" classStyle={layoutStyles.imagePlaceholder} />
+  <li sx={layoutStyles.card}>
+    <div sx={layoutStyles.imageWrap}>
+      <div aria-hidden="true" sx={layoutStyles.imagePlaceholder} />
       {p.discount > 0 && (
-        <span classStyle={[textStyles.badge, p.discount >= 30 && textStyles.badgeHigh]}>
-          <span classStyle={shared.srOnly}>Reduced by </span>-{p.discount}%
+        <span sx={[textStyles.badge, p.discount >= 30 && textStyles.badgeHigh]}>
+          <span sx={shared.srOnly}>Reduced by </span>-{p.discount}%
         </span>
       )}
       <button
         type="button"
         aria-pressed={p.wishlisted}
         aria-label={p.wishlisted ? "Remove from wishlist" : "Add to wishlist"}
-        classStyle={[buttonBase.base, controlsStyles.wishlist, shared.focusRing, shared.minTarget, p.wishlisted && controlsStyles.wishlistOn]}
+        sx={[buttonBase.base, controlsStyles.wishlist, shared.focusRing, shared.minTarget, p.wishlisted && controlsStyles.wishlistOn]}
       >
         <span aria-hidden="true">♥</span>
       </button>
     </div>
-    <h3 classStyle={textStyles.title}>{p.title}</h3>
-    <div role="img" aria-label={`Rated ${p.rating} out of 5`} classStyle={textStyles.rating}>
-      <div aria-hidden="true" classStyle={[textStyles.ratingFill, textStyles.fillW((p.rating / 5) * 100)]} />
+    <h3 sx={textStyles.title}>{p.title}</h3>
+    <div role="img" aria-label={`Rated ${p.rating} out of 5`} sx={textStyles.rating}>
+      <div aria-hidden="true" sx={[textStyles.ratingFill, textStyles.fillW((p.rating / 5) * 100)]} />
     </div>
-    <div classStyle={textStyles.priceRow}>
+    <div sx={textStyles.priceRow}>
       {p.discount > 0 && (
-        <span classStyle={textStyles.oldPrice}>
-          <span classStyle={shared.srOnly}>Was </span>${(p.price * (1 + p.discount / 100)).toFixed(2)}
+        <span sx={textStyles.oldPrice}>
+          <span sx={shared.srOnly}>Was </span>${(p.price * (1 + p.discount / 100)).toFixed(2)}
         </span>
       )}
-      <span classStyle={textStyles.nowPrice}>
-        {p.discount > 0 && <span classStyle={shared.srOnly}>Now </span>}${p.price.toFixed(2)}
+      <span sx={textStyles.nowPrice}>
+        {p.discount > 0 && <span sx={shared.srOnly}>Now </span>}${p.price.toFixed(2)}
       </span>
     </div>
     <button
       disabled={!p.inStock}
       aria-label={p.inStock ? `Add ${p.title} to cart` : `${p.title} is sold out`}
-      classStyle={[buttonBase.base, controlsStyles.addToCart, shared.focusRing, shared.minTarget, !p.inStock && controlsStyles.addToCartDisabled]}
+      sx={[buttonBase.base, controlsStyles.addToCart, shared.focusRing, shared.minTarget, !p.inStock && controlsStyles.addToCartDisabled]}
     >
       {p.inStock ? "Add to cart" : "Sold out"}
     </button>

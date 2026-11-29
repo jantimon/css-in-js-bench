@@ -23,7 +23,7 @@ const styles = css.create({
 });
 
 const TranslatedDot = (props: P) => (
-  <div classStyle={[styles.base, styles.dyn(props.translateX)]}>{props.children}</div>
+  <div sx={[styles.base, styles.dyn(props.translateX)]}>{props.children}</div>
 );
 
 export default (i: () => number) => {

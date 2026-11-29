@@ -1,4 +1,4 @@
-// Plumeria on Solid — the variant/state button. Every branch is a `classStyle` array
+// Plumeria on Solid — the variant/state button. Every branch is an `sx` array
 // entry and the compiler resolves the whole ladder at build time: right-wins, so the ghost/
 // secondary overrides beat the base and the inactive layer, and the element ships one
 // flat class list with no runtime merge. Default-exports a single-instance render(i)
@@ -45,7 +45,7 @@ interface P {
 
 const Button = (props: P) => (
   <button
-    classStyle={[
+    sx={[
       styles.btn,
       !props.$active && styles.inactive,
       props.$variant === "secondary" && styles.secondary,

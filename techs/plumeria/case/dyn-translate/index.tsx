@@ -23,7 +23,7 @@ const styles = css.create({
 });
 
 const TranslatedDot: FunctionComponent<P> = ({ translateX, children }) => (
-  <div classStyle={[styles.base, styles.dyn(translateX)]}>{children}</div>
+  <div sx={[styles.base, styles.dyn(translateX)]}>{children}</div>
 );
 
 export default (i: number) => {
