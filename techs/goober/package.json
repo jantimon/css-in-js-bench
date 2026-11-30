@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#14b8a6",
+    "versionOf": "goober",
     "buildPlugin": null,
     "appStylesheet": null,
     "cssKind": "runtime"

@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#6366f1",
+    "versionOf": "@stylexjs/stylex",
     "buildPlugin": "stylex",
     "appStylesheet": "stylex",
     "cssKind": "atomic",

@@ -4,6 +4,7 @@
 // never drift.
 
 import type { SpanTiming } from "@jantimon/web-performance-debugger";
+import type { LaneVersions } from "./versions.ts";
 
 /** A workload definition — `cases/<id>.ts` default-exports this (§5). */
 export interface CaseMeta {
@@ -35,6 +36,8 @@ export interface TechBench {
    * framework floor — the marginal-JS subtraction and the attribution's framework
    * bucket both key on this. */
   framework?: "solid";
+  /** The dependency whose installed version the report shows. Absent for hand-written CSS. */
+  versionOf?: string;
   /** Hidden by default in the report's lane filter (one click to show), left out of the
    * Key-findings panel. For diagnostic variants that matter to one library's maintainers
    * more than to a cross-library comparison, and for extreme outliers that would skew the
@@ -194,4 +197,6 @@ export interface RunMeta {
   browsers?: { chrome?: string; firefox?: string };
   /** Instances rendered into each snapshot html (bench.config snapshotN) — used to derive per-element costs. */
   snapshotN?: number;
+  /** Package versions each lane was measured with. */
+  versions?: Record<string, LaneVersions>;
 }

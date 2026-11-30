@@ -28,6 +28,7 @@ import { writeJsonAtomic } from "./report/wpd-results.ts";
 import { chromium, type Browser } from "@playwright/test";
 import type { CaseMeta, InteractionSamples, NsweepSample, PayloadSample, RenderHtmlFn, RunMeta, Snapshot, SourceFile, SsrModule } from "./report/types.ts";
 import { INTERACTION_PROTOCOL, SOURCE_EXT } from "./report/types.ts";
+import { laneVersions, type LaneVersions } from "./report/versions.ts";
 import { verify } from "./verify.ts";
 import { serveBrowserFixture } from "./scripts/browser-fixture.ts";
 import { settleStatic, validateBrowserFixtureWithRetry } from "./scripts/browser-validation.ts";
@@ -639,9 +640,14 @@ async function main() {
   } catch {}
   const allTechs = [...new Set(Object.keys(allSnaps).map((k) => k.split("/")[1]))].sort();
   const allCases = [...new Set(Object.keys(allSnaps).map((k) => k.split("/")[0]))].sort();
+  // A filtered run keeps the versions of the lanes it did not measure.
+  const metaFile = join(RESULT_DIR, "meta.json");
+  const versions: Record<string, LaneVersions> = { ...(existsSync(metaFile) ? (JSON.parse(readFileSync(metaFile, "utf8")) as RunMeta).versions : {}) };
+  for (const tech of techs.filter((t) => Object.keys(snapshots).some((key) => key.endsWith(`/${t}`)))) versions[tech] = laneVersions(join(TECHS_DIR, tech), JSON.parse(readFileSync(join(TECHS_DIR, tech, "package.json"), "utf8")).bench);
+  for (const tech of Object.keys(versions)) if (!allTechs.includes(tech)) delete versions[tech];
   // host describes the hardware, not the machine's network name (the report publishes it).
-  const meta: RunMeta = { host: `${os.cpus()[0]?.model ?? "unknown"} (${os.arch()})`, node: process.version, timestamp: new Date().toISOString(), gitSha, techs: allTechs, cases: allCases, snapshotN: benchConfig.snapshotN };
-  writeFileSync(join(RESULT_DIR, "meta.json"), JSON.stringify(meta, null, 2) + "\n");
+  const meta: RunMeta = { host: `${os.cpus()[0]?.model ?? "unknown"} (${os.arch()})`, node: process.version, timestamp: new Date().toISOString(), gitSha, techs: allTechs, cases: allCases, snapshotN: benchConfig.snapshotN, versions };
+  writeFileSync(metaFile, JSON.stringify(meta, null, 2) + "\n");
   if (httpJobs.length) {
     console.log(`HTTP: ${httpJobs.length} cells × ${benchConfig.autocannon.rounds} shuffled blocks; separate server and load processes`);
     await runHttpPass(httpJobs, benchConfig.autocannon, {

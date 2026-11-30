@@ -18,6 +18,7 @@ import { CASE_PRIORITY } from "./report/priority.ts";
 import { groupTechs } from "./report/families.ts";
 import { BarChart, type Bar } from "./report/components/BarChart.tsx";
 import { AttributionChart, type AttrRow } from "./report/components/AttributionChart.tsx";
+import { setTipVersions } from "./report/components/BarTip.tsx";
 import { SsrSteps } from "./report/components/SsrSteps.tsx";
 import { InfoTip } from "./report/components/InfoTip.tsx";
 import { niceScale, tickText } from "./report/components/Axis.tsx";
@@ -155,6 +156,7 @@ async function main() {
     gitSha: wpdManifest.environment.gitSha,
     browsers: { chrome: wpdManifest.wpd.chrome, firefox: wpdManifest.wpd.firefox },
   };
+  setTipVersions(meta.versions);
   const hl = await makeHighlighter();
   // Compile the per-cell editor files into assets/code/ (after the assets copy above, so
   // it isn't wiped). The report references them from the <iframe> editor by convention.
@@ -1043,6 +1045,7 @@ h1{margin:0 0 12px;font-size:30px;font-weight:750;letter-spacing:-.02em;display:
 @supports (anchor-name:--a){
   .bar-row[tabindex]{outline:none}
   .bar-tip{position:fixed;position-anchor:--bar-tip;position-area:top;position-try-fallbacks:flip-block;margin:6px 0;grid-template-columns:auto auto;gap:3px 14px;align-items:baseline;width:max-content;max-width:calc(100vw - 24px);background:var(--raised);border:1px solid var(--line-2);border-radius:8px;padding:9px 11px;font:400 12px/1.4 -apple-system,system-ui,sans-serif;color:var(--fg-2);box-shadow:0 8px 24px rgba(0,0,0,.55);z-index:30;pointer-events:none}
+  .bt-version{grid-column:1/-1;margin:-3px 0 4px;color:var(--muted);font-size:11px}
   .bt-title{grid-column:1/-1;display:flex;align-items:center;gap:6px;font-weight:600;color:var(--fg);margin-bottom:3px}
   .bt-visual{grid-column:1/-1;display:flex;justify-content:center;margin:2px 0 6px}
   .bt-key{display:flex;align-items:center;gap:6px;color:var(--muted);white-space:nowrap}

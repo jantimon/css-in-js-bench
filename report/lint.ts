@@ -47,6 +47,7 @@ for (const tech of readdirSync(TECHS_DIR, { withFileTypes: true }).filter((d) =>
     if (!APP_STYLESHEETS.has(b.appStylesheet ?? null)) fail(`${tech}: bench.appStylesheet "${b.appStylesheet}" invalid`);
     if (!CSS_KINDS.has(b.cssKind)) fail(`${tech}: bench.cssKind "${b.cssKind}" invalid`);
     if (!FRAMEWORKS.has(b.framework)) fail(`${tech}: bench.framework "${b.framework}" invalid`);
+    if (b.versionOf !== undefined && !pkg.dependencies?.[b.versionOf]) fail(`${tech}: bench.versionOf "${b.versionOf}" is not a dependency`);
   }
 
   // A case folder is either a cell (index.tsx that default-exports) or a refusal

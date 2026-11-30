@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#fb923c",
+    "versionOf": "@plumeria/core",
     "buildPlugin": "plumeria",
     "appStylesheet": null,
     "cssKind": "atomic",

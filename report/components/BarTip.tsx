@@ -1,5 +1,10 @@
 import React from "react";
+import { versionText, type LaneVersions } from "../versions.ts";
 import { logoFor } from "./TechLabel.tsx";
+
+let versions: Record<string, LaneVersions> = {};
+/** Set once before rendering, so every chart's hover card can name the measured versions. */
+export const setTipVersions = (v: Record<string, LaneVersions> | undefined) => void (versions = v ?? {});
 
 export interface TipLine {
   label: string;
@@ -28,9 +33,11 @@ export interface TipRank {
 export function BarTip({ title, tech, visual, lines, rank, note }: { title: string; tech?: string; visual?: React.ReactNode; lines: TipLine[]; rank?: TipRank; note?: string }) {
   const logo = tech ? logoFor(tech) : null;
   const best = rank?.rows[0];
+  const version = tech ? versionText(versions[tech]) : "";
   return (
     <span className="bar-tip" role="tooltip" data-screen-only>
       <span className="bt-title">{logo ? <img className="tech-logo" src={logo} alt="" /> : null}{title}</span>
+      {version ? <span className="bt-version">{version}</span> : null}
       {visual ? <span className="bt-visual">{visual}</span> : null}
       {lines.map((l) => (
         <React.Fragment key={l.label}>
