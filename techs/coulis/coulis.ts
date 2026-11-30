@@ -4,7 +4,7 @@ import { createCoulis } from "coulis";
 const rule = "coulis[selector]{coulis[declaration]}";
 const media = (query: string, selector = "coulis[selector]") => `@media ${query}{${selector}{coulis[declaration]}}`;
 
-export const { createStyles, getCriticalStyleSheets, getStyleSheets } = createCoulis({
+export const { createStyles, getCriticalStyleSheets } = createCoulis({
   properties() {
     return {
       alignItems: true, aspectRatio: true, background: true, backgroundColor: true, backgroundImage: true,
