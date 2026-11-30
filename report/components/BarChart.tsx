@@ -14,6 +14,8 @@ export interface Bar {
   spread: number;
   /** normalized cost — ms per 1,000 DOM elements — so heavy and light workloads compare */
   msPer1kElems?: number;
+  /** uncompressed HTML of one response, in bytes */
+  htmlBytes?: number;
 }
 
 // A horizontal bar per tech, sorted fastest-first by the report (§10.8). Each row
@@ -37,6 +39,7 @@ export function BarChart({ bars, unit, higherBetter, order }: { bars: Bar[]; uni
               { label: "median", value: `${Math.round(b.value).toLocaleString()} ${unit}` },
               ...(b.spread > 0 ? [{ label: "spread", value: `±${Math.round(b.spread * 100)}%` }] : []),
               ...(b.msPer1kElems !== undefined ? [{ label: "per 1k elements", value: `${b.msPer1kElems.toFixed(2)} ms` }] : []),
+              ...(b.htmlBytes !== undefined ? [{ label: "HTML (uncompressed)", value: `${Math.round(b.htmlBytes / 1000).toLocaleString()} kB` }] : []),
             ]}
             rank={{ value: b.value, unit, higherBetter, index: i, rows: sorted }}
           />

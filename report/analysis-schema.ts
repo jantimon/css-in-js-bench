@@ -73,8 +73,8 @@ export interface StudyAnalysis {
 
 /** Human titles for the summary table, in report section order. */
 export const MEASUREMENT_TITLES: Record<MeasurementKey, string> = {
-  microbench: "SSR throughput",
-  autocannon: "Load req/s",
+  autocannon: "SSR request",
+  microbench: "SSR render only",
   attribution: "SSR CPU split",
   hydrate: "Hydration",
   inp: "Interaction",

@@ -11,8 +11,8 @@ what each one costs at SSR, in the browser and in bytes.
 
 | Measurement | What it means | Tool |
 | --- | --- | --- |
-| SSR render throughput | component renders per second in Node, rendering only | tinybench |
-| SSR throughput under load | HTTP requests per second, each rendering the full page | autocannon |
+| SSR request | pages per second, rendering the page and sending it over HTTP | autocannon |
+| SSR render only | pages per second, rendering without sending | tinybench |
 | Where the SSR time goes | render CPU split into framework, styling library and components | WPD, Node profile |
 | Hydration, interaction, cold mount | browser time to hydrate, update every instance, mount from empty | Playwright, Chrome profile via WPD |
 | Browser render work | style recalcs, layout and paint on cold mount | WPD, Chrome and Firefox |
