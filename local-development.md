@@ -65,15 +65,15 @@ The tests write no measurement files. Set `BROWSER_STYLES_CASES=all` to make
 | `--measure=<list>` | only these measurements, comma separated |
 | `--resume-http` | resume an interrupted `autocannon` pass (with `--measure=autocannon` only) |
 
-Without `--measure` it runs `microbench` (SSR render throughput) and `payload` (page
+Without `--measure` it runs `microbench` (SSR render only) and `payload` (page
 bytes). Both are fast and stable. The other measurements are opt-in:
 
 | `--measure` | Report section | Note |
 | --- | --- | --- |
-| `microbench` | SSR render throughput | default |
+| `microbench` | SSR render only | default |
 | `payload` | page bytes | default |
 | `nsweep` | scaling | |
-| `autocannon` | SSR throughput under load | runs only without `--tech` and `--case` |
+| `autocannon` | SSR request | runs only without `--tech` and `--case` |
 | `hydrate` | client hydration | browser |
 | `inp` | interaction update | browser |
 | `mount` | cold mount | browser |
@@ -143,8 +143,8 @@ Copy the closest existing lane in `techs/` and change it:
 - `vite.microbench.config.ts`: the SSR build, output to `dist/microbench/entry.mjs`
 - `vite.hydrate.config.ts` and `client-entry.tsx`: the browser build
 - `ssr-entry.tsx`: exports `renderCase(caseId, n)` returning `{ html, css }`. Export
-  `renderHtml` as well when collecting CSS is build-time work, so SSR render throughput
-  times rendering only.
+  `renderHtml` as well when collecting CSS is build-time work, so SSR render only
+  leaves it out.
 - `case/<id>/index.tsx` for each case the lane covers. It default-exports
   `(i) => ReactElement`, or `(i: () => number) => JSX.Element` on a Solid lane.
 

@@ -18,6 +18,7 @@ import { CASE_PRIORITY } from "./report/priority.ts";
 import { groupTechs } from "./report/families.ts";
 import { BarChart, type Bar } from "./report/components/BarChart.tsx";
 import { AttributionChart, type AttrRow } from "./report/components/AttributionChart.tsx";
+import { SsrSteps } from "./report/components/SsrSteps.tsx";
 import { InfoTip } from "./report/components/InfoTip.tsx";
 import { niceScale, tickText } from "./report/components/Axis.tsx";
 import { setDefaultLanes } from "./report/default-lanes.ts";
@@ -217,7 +218,7 @@ async function main() {
       .filter((t) => acan[`${caseId}/${t}`]?.length)
       .map((t) => {
         const xs = acan[`${caseId}/${t}`];
-        return { tech: t, label: techs[t].label, color: techs[t].bench.color, value: median(xs), spread: spread(xs) };
+        return { tech: t, label: techs[t].label, color: techs[t].bench.color, value: median(xs), spread: spread(xs), htmlBytes: http.responseBytes[`${caseId}/${t}`] };
       });
     // attribution: SSR render time split by package (react / lib / component / other).
     const attrRows: AttrRow[] = usedTechs
@@ -521,41 +522,23 @@ async function main() {
               <h3 className="chart-title">Source and output<HideMeasure k="code" /></h3>
               <Editor caseId={caseId} lanes={editorLanes} caseIds={caseIds} />
             </div>
-            <div data-group="Server" data-measure="microbench">
-              <div className="ch-head">
-                <div className="ch-text">
-                  <h3 className="chart-title">
-                    SSR render throughput
-                    <InfoTip>
-                      How many components Node renders to an HTML string per second.
-                      <span className="tip-p">Measured with tinybench: each sample renders all components of this page once, after a warm-up and a full garbage collection. Only rendering is timed. Building, HTTP and the browser are left out.</span>
-                    </InfoTip>
-                    <HideMeasure k="microbench" />
-                  </h3>
-                  <p className="ch-cap">Components rendered to HTML per second on the server (higher is faster)</p>
-                </div>
-                <a className="tool-mark" href="https://github.com/tinylibs/tinybench" aria-label="tinybench by Mohammad Bagher Abiyat">
-                  <span className="tip">tinybench is an npm package that times a JavaScript function over many runs. We use tinybench to time how fast each library renders the page to HTML in Node. By Mohammad Bagher Abiyat.</span>
-                <span className="tm-word">tiny<b>bench</b></span>
-                <img className="tm-av" src="assets/logos/aslemammad.avif" alt="" width={18} height={18} loading="lazy" />
-              </a>
-              </div>
-              <BarChart bars={bars} unit="renders/s" higherBetter />
-            </div>
             {acanBars.length ? (
-              <div data-measure="autocannon">
+              <div data-group="Server" data-measure="autocannon">
                 <div className="ch-head">
                   <div className="ch-text">
-                    <h3 className="chart-title">
-                      SSR throughput under load
+                    <div className="ch-title-row">
+<h3 className="chart-title">
+                      SSR request
                       <InfoTip>
-                        How many whole pages a Node server delivers per second while many clients ask at once.
+                        How many whole pages a Node server renders and sends per second, over HTTP on the same machine and without compression.
                         <span className="tip-p">Measured with autocannon on this machine: each request renders all components of this page to HTML and sends the response back, over several open connections. Building, browser work and real network delay are left out.</span>
                         <span className="tip-p">One request is one whole page: a page of 400 product cards counts as one request.</span>
                       </InfoTip>
                       <HideMeasure k="autocannon" />
                     </h3>
-                    <p className="ch-cap">HTTP requests per second, each rendering the whole page (higher is faster)</p>
+<SsrSteps send={true} />
+</div>
+                    <p className="ch-cap">Pages per second (higher is faster)</p>
                   </div>
                   <a className="tool-mark" href="https://github.com/mcollina/autocannon" aria-label="autocannon by Matteo Collina">
                   <span className="tip">autocannon is an npm package for HTTP load testing. We use autocannon to simulate high traffic on a Node server rendering the HTML. By Matteo Collina.</span>
@@ -564,9 +547,34 @@ async function main() {
                   <img className="tm-av" src="assets/logos/mcollina.avif" alt="" width={18} height={18} loading="lazy" />
                 </a>
                 </div>
-                <BarChart bars={acanBars} unit="req/s" higherBetter />
+                <BarChart bars={acanBars} unit="pages/s" higherBetter />
               </div>
             ) : null}
+            <div data-group={acanBars.length ? undefined : "Server"} data-measure="microbench">
+              <div className="ch-head">
+                <div className="ch-text">
+                  <div className="ch-title-row">
+<h3 className="chart-title">
+                    SSR render only
+                    <InfoTip>
+                      How many whole pages Node renders to an HTML string per second, without turning the string into a response and sending it.
+                      <span className="tip-p">Measured with tinybench: each sample renders all components of this page once, after a warm-up and a full garbage collection. Only rendering is timed. Building, HTTP and the browser are left out.</span>
+                      <span className="tip-p">The timing runs differ from the request chart (warm-up and garbage collection), so do not subtract one from the other.</span>
+                    </InfoTip>
+                    <HideMeasure k="microbench" />
+                  </h3>
+<SsrSteps send={false} />
+</div>
+                  <p className="ch-cap">Pages per second without sending (higher is faster)</p>
+                </div>
+                <a className="tool-mark" href="https://github.com/tinylibs/tinybench" aria-label="tinybench by Mohammad Bagher Abiyat">
+                  <span className="tip">tinybench is an npm package that times a JavaScript function over many runs. We use tinybench to time how fast each library renders the page to HTML in Node. By Mohammad Bagher Abiyat.</span>
+                <span className="tm-word">tiny<b>bench</b></span>
+                <img className="tm-av" src="assets/logos/aslemammad.avif" alt="" width={18} height={18} loading="lazy" />
+              </a>
+              </div>
+              <BarChart bars={bars.map((b) => ({ ...b, value: b.value / cm.n }))} unit="pages/s" higherBetter />
+            </div>
             {attrRows.length ? (
               <div data-measure="attribution">
                 <div className="ch-head">
@@ -918,6 +926,15 @@ h1{margin:0 0 12px;font-size:30px;font-weight:750;letter-spacing:-.02em;display:
 /* Chart heading row: name + caption on the left, the tool mark or banner on the right. */
 .ch-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin:0 0 14px}
 .ch-text{min-width:0}
+.ch-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+/* A static label, so it has no fill and no link colour, unlike the tool mark. */
+.ssr-steps{display:inline-flex;height:20px;box-sizing:border-box;border:1px solid var(--line-2);border-radius:5px;font-size:12px;font-weight:500;line-height:1;color:var(--fg-3);cursor:help;position:relative}
+.ssr-step{display:inline-flex;align-items:center;gap:5px;padding:0 7px}
+.ssr-step+.ssr-step{border-left:1px solid var(--line-2)}
+.ssr-step svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.ssr-step .ssr-slash-gap{stroke:var(--panel);stroke-width:1.6}
+.ssr-step.off{color:var(--muted)}
+.ssr-step.off>span{text-decoration:line-through}
 .ch-cap{margin:4px 0 0;font-size:13px;color:var(--muted);max-width:80ch}
 /* Space between sections (88px) is several times the largest space inside one, so each
    heading reads as the start of its own chart. */
@@ -957,10 +974,10 @@ h1{margin:0 0 12px;font-size:30px;font-weight:750;letter-spacing:-.02em;display:
 .hide-measure{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;margin-left:5px;padding:0;border:1px solid var(--line-2);border-radius:50%;background:none;color:var(--muted);cursor:pointer;position:relative;vertical-align:middle}
 .hide-measure svg{display:block}
 .hide-measure:hover,.hide-measure:focus-visible{color:var(--fg-2);border-color:var(--muted-2)}
-.info .tip,.hide-measure .tip{display:none;position:absolute;bottom:150%;left:50%;transform:translateX(-50%);width:max-content;max-width:330px;background:var(--raised);border:1px solid var(--line-2);border-radius:8px;padding:9px 11px;font:400 12px/1.55 -apple-system,system-ui,sans-serif;color:var(--fg-2);text-transform:none;letter-spacing:0;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.55);white-space:normal;text-align:left}
+.info .tip,.hide-measure .tip,.ssr-steps .tip{display:none;position:absolute;bottom:150%;left:50%;transform:translateX(-50%);width:max-content;max-width:330px;background:var(--raised);border:1px solid var(--line-2);border-radius:8px;padding:9px 11px;font:400 12px/1.55 -apple-system,system-ui,sans-serif;color:var(--fg-2);text-transform:none;letter-spacing:0;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.55);white-space:normal;text-align:left}
 .tip .tip-p{display:block;margin-top:7px}
 .tip .tip-src{color:var(--muted)}
-.info:hover .tip,.info:focus .tip,.hide-measure:hover .tip,.hide-measure:focus-visible .tip{display:block}
+.ssr-steps:hover .tip,.ssr-steps:focus .tip,.info:hover .tip,.info:focus .tip,.hide-measure:hover .tip,.hide-measure:focus-visible .tip{display:block}
 .bars,.attr{display:grid;grid-template-columns:200px 1fr minmax(56px,max-content);column-gap:14px;row-gap:0;align-items:center}
 .bars{margin-bottom:8px}
 /* Rows touch (padding, not row-gap) so the pointer never crosses a dead zone between bars. */
@@ -1184,6 +1201,8 @@ a.mono:hover{text-decoration:underline}
   .axis i:first-child b{left:0;transform:none}
   .axis i:last-child b{left:auto;right:0;transform:none}
   .axis i:last-child b u{position:static;margin-left:3px}
+  /* Too long for a narrow axis, and every row shows it. */
+  .axis[data-unit="pages/s"] i:last-child b u{display:none}
   .bar-val{grid-column:2;grid-row:1;min-width:0;text-align:right;line-height:1.35;white-space:nowrap}
   .bar-breakdown{display:block;margin-left:0;font-size:10.5px}
   .rt .bar-label{justify-content:flex-start}
@@ -1205,7 +1224,7 @@ a.mono:hover{text-decoration:underline}
   .ed-main{width:100%}
   .ed-frame,.ed-shot,.ed-note{height:min(440px,65vh)}
   .ed-shot{padding:8px}
-  .info .tip,.hide-measure .tip{position:fixed;left:12px;right:12px;bottom:12px;width:auto;max-width:none;transform:none}
+  .info .tip,.hide-measure .tip,.ssr-steps .tip{position:fixed;left:12px;right:12px;bottom:12px;width:auto;max-width:none;transform:none}
   .page-foot{padding-inline:12px}
 }
 /* Print: the light palette is the token block above, re-valued; everything a reader can
@@ -1228,8 +1247,8 @@ const MEASURE_GROUPS: { group: string; items: [string, string][] }[] = [
   {
     group: "Server",
     items: [
-      ["microbench", "Throughput"],
-      ["autocannon", "Load req/s"],
+      ["autocannon", "Request"],
+      ["microbench", "Render only"],
       ["attribution", "CPU split"],
       ["nsweep", "Scaling"],
     ],
@@ -1262,7 +1281,7 @@ const GH_CORNER_SVG = '<svg viewBox="4.5 28.5 310 310" aria-hidden="true">\n    
 /** The header's three places where styling costs something, in the order a page travels. */
 function HeadPipeline() {
   const stages = [
-    { name: "Server", color: "#58a6ff", icon: <><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><circle cx="7" cy="7.5" r=".9" fill="currentColor" /><circle cx="7" cy="16.5" r=".9" fill="currentColor" /></>, chips: ["render throughput", "under load", "render split", "scaling"] },
+    { name: "Server", color: "#58a6ff", icon: <><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><circle cx="7" cy="7.5" r=".9" fill="currentColor" /><circle cx="7" cy="16.5" r=".9" fill="currentColor" /></>, chips: ["request", "render only", "render split", "scaling"] },
     { name: "Network", color: "#3fb950", icon: <path d="M4 8h13l-3-3M20 16H7l3 3" />, chips: ["JS bytes", "CSS bytes", "HTML bytes"] },
     { name: "Browser", color: "#bc8cff", icon: <><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18" /><circle cx="6" cy="6.5" r=".7" fill="currentColor" /><circle cx="8.5" cy="6.5" r=".7" fill="currentColor" /></>, chips: ["hydration", "updates", "cold mount", "style & layout"] },
   ];

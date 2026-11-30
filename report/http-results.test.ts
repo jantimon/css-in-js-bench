@@ -31,12 +31,12 @@ test("isolated HTTP rates include measured zero and leave raw latency distributi
 });
 
 test("shared-process results remain viewable and cannot share a chart with isolated results", () => {
-  assert.deepEqual(httpResults({ lane: [0, 2, 3] }), { samples: { lane: [0, 2, 3] }, protocol: "shared-process" });
+  assert.deepEqual(httpResults({ lane: [0, 2, 3] }), { samples: { lane: [0, 2, 3] }, responseBytes: {}, protocol: "shared-process" });
   assert.match(httpMeasurementNote("shared-process"), /share one Node process/);
   assert.match(httpMeasurementNote(HTTP_PROTOCOL), /separate processes/);
   for (const data of [{ old: [1], isolated: fixture() }, { isolated: fixture(), old: [1] }])
     assert.throws(() => httpResults(data), /cannot mix/);
-  assert.deepEqual(httpResults({}), { samples: {}, protocol: null });
+  assert.deepEqual(httpResults({}), { samples: {}, responseBytes: {}, protocol: null });
 });
 
 test("failed or partial HTTP cells cannot become throughput bars", () => {
@@ -106,4 +106,12 @@ test("v2 report rejects missing or failed warmups", () => {
   assert.throws(() => httpResults({ cell: incomplete }), /warmup/);
   const failed = fixture(); failed.rounds[0].warmupResults[0].mismatches = 1;
   assert.throws(() => httpResults({ cell: failed }), /warmup mismatches/);
+});
+
+test("response size is the median of bytes received per request", () => {
+  const cell = fixture();
+  cell.rounds.forEach((round, i) => Object.assign(round.result, { throughput: { total: 1000 * (i + 1) } }));
+  for (const round of cell.rounds) Object.assign(round.result.requests, { total: 10 });
+  assert.equal(httpResults({ cell }).responseBytes.cell, 100 * (cell.rounds.length >> 1) + 100);
+  assert.deepEqual(httpResults({ cell: fixture() }).responseBytes, {});
 });

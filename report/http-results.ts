@@ -11,9 +11,12 @@ const positiveInteger = (value: unknown): value is number =>
 /** Read round request rates without pooling latency percentiles or mixing process setups. */
 export function httpResults(data: Record<string, unknown>): {
   samples: Record<string, number[]>;
+  /** median response size in bytes, as received by the load process (uncompressed, with headers) */
+  responseBytes: Record<string, number>;
   protocol: HttpProtocol | null;
 } {
   const samples: Record<string, number[]> = {};
+  const responseBytes: Record<string, number> = {};
   let protocol: HttpProtocol | null = null;
   let configuration: string | null = null;
   let generation: string | null = null;
@@ -21,6 +24,7 @@ export function httpResults(data: Record<string, unknown>): {
     const fail = (reason: string): never => { throw new Error(`HTTP results ${key}: ${reason}`); };
     let cellProtocol: HttpProtocol;
     let rates: number[];
+    const sizes: number[] = [];
     if (Array.isArray(value)) {
       if (!value.length || !value.every(nonnegative)) fail("shared-process samples must be nonempty finite request rates");
       cellProtocol = "shared-process";
@@ -80,6 +84,9 @@ export function httpResults(data: Record<string, unknown>): {
         for (const name of ["errors", "timeouts", "non2xx", "mismatches"]) {
           if (!nonnegative(measured[name]) || measured[name] !== 0) fail(`round ${name} must be zero`);
         }
+        const received = (measured.throughput as Record<string, unknown> | undefined)?.total;
+        const answered = (measured.requests as Record<string, unknown>).total;
+        if (nonnegative(received) && nonnegative(answered) && answered > 0) sizes.push(received / answered);
         return (measured.requests as { average: number }).average;
       });
       cellProtocol = cell.protocol as HttpProtocol;
@@ -87,8 +94,9 @@ export function httpResults(data: Record<string, unknown>): {
     if (protocol !== null && protocol !== cellProtocol) throw new Error("HTTP results cannot mix shared-process and isolated HTTP protocols; regenerate the HTTP pass for all lanes");
     protocol = cellProtocol;
     samples[key] = rates;
+    if (sizes.length) responseBytes[key] = sizes.sort((a, b) => a - b)[sizes.length >> 1];
   }
-  return { samples, protocol };
+  return { samples, responseBytes, protocol };
 }
 
 export function httpMeasurementNote(protocol: HttpProtocol | null): string {
