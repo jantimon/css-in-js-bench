@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#e11d48",
+    "versionOf": "coulis",
     "buildPlugin": null,
     "appStylesheet": null,
     "cssKind": "runtime"
