@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#a3e635",
+    "versionOf": "@bamboocss/dev",
     "buildPlugin": null,
     "appStylesheet": "bamboo",
     "cssKind": "atomic",

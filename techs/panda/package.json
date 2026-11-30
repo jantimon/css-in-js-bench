@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#f472b6",
+    "versionOf": "@pandacss/dev",
     "buildPlugin": null,
     "appStylesheet": "panda",
     "cssKind": "atomic"

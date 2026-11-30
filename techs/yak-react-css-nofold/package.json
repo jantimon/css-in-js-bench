@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#a21caf",
+    "versionOf": "@yak/react",
     "buildPlugin": "yak",
     "appStylesheet": null,
     "cssKind": "extracted",

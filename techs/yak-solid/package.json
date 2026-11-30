@@ -1,10 +1,11 @@
 {
   "name": "yak-solid",
-  "description": "@yak/solid (styled API, Solid 2)",
+  "description": "@yak/solid (styled API)",
   "private": true,
   "type": "module",
   "bench": {
     "color": "#2c4f7c",
+    "versionOf": "@yak/solid",
     "buildPlugin": "yak",
     "appStylesheet": null,
     "cssKind": "extracted",

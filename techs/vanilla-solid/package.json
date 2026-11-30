@@ -1,6 +1,6 @@
 {
   "name": "vanilla-solid",
-  "description": "vanilla Solid (hand-written plain CSS)",
+  "description": "vanilla Solid (plain CSS)",
   "private": true,
   "type": "module",
   "bench": {

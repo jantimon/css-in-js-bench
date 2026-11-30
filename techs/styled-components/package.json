@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#ef4444",
+    "versionOf": "styled-components",
     "buildPlugin": null,
     "appStylesheet": null,
     "cssKind": "runtime"

@@ -1,6 +1,6 @@
 {
   "name": "vanilla",
-  "description": "vanilla (hand-written plain CSS)",
+  "description": "vanilla React (plain CSS)",
   "private": true,
   "type": "module",
   "bench": {
