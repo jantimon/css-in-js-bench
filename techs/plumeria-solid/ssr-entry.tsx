@@ -1,12 +1,12 @@
 // Plumeria SSR entry with Solid 2 in place of React, so the pair isolates what the
 // FRAMEWORK costs a build-time atomic library. css.create is compiled by the unplugin to
-// build-time atomic CSS, emitted as a sibling sheet, and the `classStyle` JSX prop is
+// build-time atomic CSS, emitted as a sibling sheet, and the `sx` JSX prop is
 // rewritten to a literal class attribute — so this bundle contains no Plumeria runtime
 // at all. That sheet holds EVERY case's atomic rules (one build per tech), so renderCase
 // slices it to the classes THIS render used, giving per-case { html, css }. renderHtml is
 // the microbench hot path (no slice).
 //
-// The cases are written exactly as the React lane's are, `classStyle` and all: Plumeria
+// The cases are written exactly as the React lane's are, `sx` and all: Plumeria
 // rewrites the JSX attribute itself, so any renderer whose components are JSX gets the
 // same build-time resolution. It is a JSX-level transform, not a React one — what it
 // cannot read is a template format it does not parse, like a .svelte or .vue SFC.

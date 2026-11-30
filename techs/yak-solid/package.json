@@ -1,21 +1,22 @@
 {
   "name": "yak-solid",
-  "description": "@yak/solid (styled API, Solid 2)",
+  "description": "@yak/solid (styled API)",
   "private": true,
   "type": "module",
   "bench": {
     "color": "#2c4f7c",
+    "versionOf": "@yak/solid",
     "buildPlugin": "yak",
     "appStylesheet": null,
     "cssKind": "extracted",
     "framework": "solid"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.0-rc.21",
-    "@yak/solid": "0.6.0",
-    "solid-js": "2.0.0-rc.21"
+    "@solidjs/web": "2.0.4",
+    "@yak/solid": "0.6.1",
+    "solid-js": "2.0.4"
   },
   "devDependencies": {
-    "@solidjs/vite-plugin": "3.0.0-next.57"
+    "@solidjs/vite-plugin": "3.0.1"
   }
 }

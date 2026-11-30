@@ -54,6 +54,7 @@ export const FAMILIES: Family[] = [
       { tech: "panda-props", short: "style props" },
       { tech: "panda-recipe", short: "recipe" },
       { tech: "bamboo", short: "Bamboo" },
+      { tech: "bamboo-solid", short: "Bamboo" },
     ],
   },
   {
@@ -75,8 +76,8 @@ export const FAMILIES: Family[] = [
   {
     group: "Plumeria",
     items: [
-      { tech: "plumeria", short: "classStyle" },
-      { tech: "plumeria-solid", short: "classStyle" },
+      { tech: "plumeria", short: "sx" },
+      { tech: "plumeria-solid", short: "sx" },
     ],
   },
   {

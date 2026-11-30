@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#06b6d4",
+    "versionOf": "@emotion/react",
     "buildPlugin": null,
     "appStylesheet": null,
     "cssKind": "runtime"

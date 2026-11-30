@@ -107,18 +107,18 @@ const styles = css.create({
   },
   active: {
     color: "#000",
+    "::after": {
+      borderBottomColor: "#eeb524"
+    },
+    ":focus-visible::after": {
+      borderBottomColor: "#007bc7"
+    },
     [anchor]: {
       anchorName: "--active-tab",
       "::after": {
         borderBottomColor: "#ddd",
         opacity: 0
       }
-    },
-    "::after": {
-      borderBottomColor: "#eeb524"
-    },
-    ":focus-visible::after": {
-      borderBottomColor: "#007bc7"
     },
   },
   tabFull: {
@@ -135,7 +135,7 @@ interface ITabProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const Tab: FunctionComponent<ITabProps> = ({ isActive, disabled, fullWidth, ...props }) => (
-  <li role="presentation" classStyle={[styles.item, fullWidth && styles.itemFull]}>
+  <li role="presentation" sx={[styles.item, fullWidth && styles.itemFull]}>
     <button
       {...props}
       type="button"
@@ -143,7 +143,7 @@ const Tab: FunctionComponent<ITabProps> = ({ isActive, disabled, fullWidth, ...p
       disabled={disabled}
       aria-selected={isActive}
       tabIndex={isActive ? 0 : -1}
-      classStyle={[styles.tab, isActive ? styles.active : styles.inactive, fullWidth && styles.tabFull]}
+      sx={[styles.tab, isActive ? styles.active : styles.inactive, fullWidth && styles.tabFull]}
     />
   </li>
 );
@@ -153,13 +153,13 @@ interface ITabsProps {
 }
 
 const Tabs: FunctionComponent<ITabsProps> = ({ children }) => (
-  <ul role="tablist" onKeyDown={handleKeyDown} classStyle={styles.list}>
+  <ul role="tablist" onKeyDown={handleKeyDown} sx={styles.list}>
     {children}
   </ul>
 );
 
 const FullWidthTabs: FunctionComponent<ITabsProps> = ({ children }) => (
-  <ul role="tablist" onKeyDown={handleKeyDown} classStyle={styles.list}>
+  <ul role="tablist" onKeyDown={handleKeyDown} sx={styles.list}>
     {children}
   </ul>
 );

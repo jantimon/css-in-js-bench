@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#94a3b8",
+    "versionOf": "cn",
     "buildPlugin": null,
     "appStylesheet": "tailwind",
     "cssKind": "utility"

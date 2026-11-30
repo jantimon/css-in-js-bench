@@ -5,6 +5,7 @@
   "type": "module",
   "bench": {
     "color": "#38bdf8",
+    "versionOf": "tailwind-merge",
     "buildPlugin": null,
     "appStylesheet": "tailwind",
     "cssKind": "utility"

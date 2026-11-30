@@ -1,0 +1,23 @@
+{
+  "name": "bamboo-solid",
+  "description": "Bamboo on Solid",
+  "private": true,
+  "type": "module",
+  "bench": {
+    "color": "#a3e635",
+    "versionOf": "@bamboocss/dev",
+    "buildPlugin": null,
+    "appStylesheet": "bamboo",
+    "cssKind": "atomic",
+    "framework": "solid"
+  },
+  "dependencies": {
+    "@bamboocss/dev": "1.64.11",
+    "@bamboocss/vite": "1.64.11",
+    "@solidjs/web": "2.0.4",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1"
+  }
+}

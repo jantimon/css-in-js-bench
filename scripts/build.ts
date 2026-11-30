@@ -1,6 +1,6 @@
 // `pnpm build` — a full report build in one command, resumable.
 //
-//   clean → samples → backfill → wpd → verify → report
+//   clean → preflight → samples → backfill → wpd → verify → report
 //
 // Each finished stage leaves a marker in .build/done/, so a rerun continues where the last
 // run stopped. `--fresh` clears the markers first; `--from <stage>` clears that stage and
@@ -9,6 +9,10 @@
 // prints it). A build takes hours, so start it detached:
 //
 //   nohup caffeinate -is pnpm build > /dev/null 2>&1 &     # then: tail -f .build/build.log
+//
+// preflight builds every lane, renders every cell and compares the markup across lanes, so a
+// lane that renders wrong stops the build before any measurement. It runs in its own process
+// to leave the heap and JIT state of the samples run alone.
 //
 // samples runs with SKIP_VERIFY=1 because verify is its own stage here, after WPD. backfill
 // re-measures each (lane, measure) the samples stage skipped, three attempts each; a lane
@@ -27,7 +31,7 @@ const SKIPPED = join(BUILD, "skipped.json");
 const TECHS = join(ROOT, "techs");
 const MEASURES = ["microbench", "payload", "nsweep", "autocannon", "hydrate", "inp", "mount", "screenshots", "buildtime"];
 const PER_LANE = MEASURES.filter((m) => m !== "autocannon");
-const STAGES = ["clean", "samples", "backfill", "wpd", "verify", "report"] as const;
+const STAGES = ["clean", "preflight", "samples", "backfill", "wpd", "verify", "report"] as const;
 type Stage = (typeof STAGES)[number];
 
 const USAGE = `pnpm build — measure every lane and case, then write BENCHMARK.html
@@ -124,6 +128,14 @@ const stages: Record<Stage, () => Promise<void>> = {
       }
     }
     say(`cleared ${cleared} build output dir(s)`);
+  },
+  async preflight() {
+    const { code, output } = await run(["gen:samples", "--measure=none"], { SKIP_VERIFY: "1" });
+    if (code !== 0) throw new Error(`preflight: gen:samples exited ${code}`);
+    const lanes = [...output.matchAll(SKIP_BUILD)].map((m) => m[1]);
+    if (lanes.length) throw new Error(`preflight: build failed for ${lanes.join(", ")}`);
+    const { code: staticCode } = await run(["verify", "--static"]);
+    if (staticCode !== 0) throw new Error("preflight: lanes render different markup — see the ✗ lines above");
   },
   async samples() {
     const { code, output } = await run(["gen:samples", `--measure=${MEASURES.join(",")}`], { SKIP_VERIFY: "1" });

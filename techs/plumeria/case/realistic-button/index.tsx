@@ -103,10 +103,10 @@ export default (i: number) => {
     <button
       type="button"
       disabled={disabled}
-      classStyle={[styles.base, variant === "primary" ? styles.primary : styles.standard]}
+      sx={[styles.base, variant === "primary" ? styles.primary : styles.standard]}
     >
       {hasIcon && (
-        <span aria-hidden="true" classStyle={styles.icon}>
+        <span aria-hidden="true" sx={styles.icon}>
           <Icon />
         </span>
       )}

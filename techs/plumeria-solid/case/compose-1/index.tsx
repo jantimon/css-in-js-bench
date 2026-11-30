@@ -1,6 +1,6 @@
 // bench-strategy: compose-depth
 // Plumeria on Solid — compose-1, the depth-sweep control. One component, one element,
-// one `classStyle` binding that the compiler rewrites to a literal class attribute:
+// one `sx` binding that the compiler rewrites to a literal class attribute:
 // nothing of the library is left at runtime. Default-exports a single-instance
 // render(i) (§6); the harness loops it.
 import type { JSX } from "@solidjs/web";
@@ -18,7 +18,7 @@ const styles = css.create({
 });
 
 const ComposedButton = (props: { children?: JSX.Element }) => (
-  <button classStyle={styles.btn}>{props.children}</button>
+  <button sx={styles.btn}>{props.children}</button>
 );
 
 export default (i: () => number) => <ComposedButton>{i()}</ComposedButton>;

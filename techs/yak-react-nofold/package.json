@@ -1,10 +1,11 @@
 {
   "name": "yak-react-nofold",
-  "description": "@yak/react (styled API) foldStatic: false",
+  "description": "@yak/react (styled API, optimization off)",
   "private": true,
   "type": "module",
   "bench": {
     "color": "#4c1d95",
+    "versionOf": "@yak/react",
     "buildPlugin": "yak",
     "appStylesheet": null,
     "cssKind": "extracted",

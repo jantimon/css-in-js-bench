@@ -1,7 +1,7 @@
 // Standalone microbench build for Plumeria on Solid (§4.2), the Solid twin of the
 // `plumeria` lane, so the pair isolates what the FRAMEWORK costs a build-time atomic
 // library. The Plumeria unplugin compiles every css.create({…}) to build-time atomic CSS
-// and rewrites the `classStyle` JSX prop to a literal class attribute, so nothing of the
+// and rewrites the `sx` JSX prop to a literal class attribute, so nothing of the
 // library survives into the SSR bundle. Its transform hook declares order:'pre', so it
 // still sees the JSX whichever side of solid() it sits on; solid({ ssr: true }) then
 // compiles the tree to Solid's string-concatenation SSR renderer. The emitted
@@ -18,7 +18,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   root: here,
-  plugins: [plumeria.vite({ styleProp: "classStyle" }), solid({ ssr: true })],
+  plugins: [plumeria.vite(), solid({ ssr: true })],
   define: { "process.env.NODE_ENV": '"production"' },
   build: {
     outDir: "dist/microbench",

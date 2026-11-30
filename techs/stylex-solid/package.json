@@ -5,19 +5,20 @@
   "type": "module",
   "bench": {
     "color": "#818cf8",
+    "versionOf": "@stylexjs/stylex",
     "buildPlugin": "stylex",
     "appStylesheet": "stylex",
     "cssKind": "atomic",
     "framework": "solid"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.0-rc.21",
+    "@solidjs/web": "2.0.4",
     "@stylexjs/stylex": "0.19.2",
     "@stylexjs/unplugin": "0.19.2",
-    "solid-js": "2.0.0-rc.21",
+    "solid-js": "2.0.4",
     "unplugin": "2.3.11"
   },
   "devDependencies": {
-    "@solidjs/vite-plugin": "3.0.0-next.57"
+    "@solidjs/vite-plugin": "3.0.1"
   }
 }
