@@ -1,0 +1,21 @@
+{
+  "name": "vanilla-extract",
+  "description": "vanilla-extract (style API)",
+  "private": true,
+  "type": "module",
+  "bench": {
+    "color": "#db2777",
+    "versionOf": "@vanilla-extract/css",
+    "buildPlugin": "vanilla-extract",
+    "appStylesheet": null,
+    "cssKind": "extracted"
+  },
+  "dependencies": {
+    "@vanilla-extract/css": "1.21.3",
+    "@vanilla-extract/dynamic": "2.1.5",
+    "@vanilla-extract/recipes": "0.5.7",
+    "@vanilla-extract/vite-plugin": "5.2.6",
+    "react": "catalog:dev",
+    "react-dom": "catalog:dev"
+  }
+}

@@ -81,6 +81,10 @@ export const FAMILIES: Family[] = [
     ],
   },
   {
+    group: "vanilla-extract",
+    items: [{ tech: "vanilla-extract", short: "style" }],
+  },
+  {
     group: "Runtime CSS-in-JS",
     items: [
       { tech: "emotion", short: "Emotion" },

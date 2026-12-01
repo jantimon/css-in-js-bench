@@ -48,6 +48,8 @@ export const TECH_ALIASES: Record<string, string> = {
   "stylex-solid": "stylex-solid",
   "cn-solid": "cn-solid",
   "plumeria-solid": "plumeria-solid",
+  "vanilla-extract": "vanilla-extract",
+  "@vanilla-extract/css": "vanilla-extract",
   "bamboo-solid": "bamboo-solid",
 };
 

@@ -157,7 +157,7 @@ How each family produces its CSS:
 | --- | --- | --- |
 | `none` | vanilla, vanilla-solid | a hand-written `styles.css` |
 | `runtime` | styled-components, Emotion, Goober, Coulis | the library's SSR API at render time |
-| `extracted` | @yak/react, @yak/solid | the sheet the yak build emits |
+| `extracted` | @yak/react, @yak/solid, vanilla-extract | the sheet the yak or vanilla-extract build emits |
 | `atomic` | StyleX, Panda, Bamboo, Plumeria | the sheet the build or codegen emits |
 | `utility` | cn, cn-solid, tailwind-merge | Tailwind run over the rendered HTML |
 
