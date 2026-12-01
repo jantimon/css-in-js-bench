@@ -1,13 +1,14 @@
 {
   "host": "AMD EPYC 9845 160-Core Processor (x64)",
   "node": "v24.21.0",
-  "timestamp": "2026-11-29T13:17:34.376Z",
-  "gitSha": "0257320",
+  "timestamp": "2026-11-30T21:17:16.531Z",
+  "gitSha": "ab04987",
   "techs": [
     "bamboo",
     "bamboo-solid",
     "cn",
     "cn-solid",
+    "coulis",
     "emotion",
     "goober",
     "panda",
@@ -44,5 +45,249 @@
     "realistic-button",
     "tabs"
   ],
-  "snapshotN": 2
+  "snapshotN": 2,
+  "versions": {
+    "bamboo": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@bamboocss/dev",
+        "version": "1.64.11"
+      }
+    },
+    "bamboo-solid": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@bamboocss/dev",
+        "version": "1.64.11"
+      }
+    },
+    "cn": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "cn",
+        "version": "0.5.2"
+      }
+    },
+    "cn-solid": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "cn",
+        "version": "0.5.2"
+      }
+    },
+    "coulis": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "coulis",
+        "version": "0.24.1"
+      }
+    },
+    "emotion": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@emotion/react",
+        "version": "11.14.0"
+      }
+    },
+    "goober": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "goober",
+        "version": "2.2.0"
+      }
+    },
+    "panda": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@pandacss/dev",
+        "version": "2.5.0"
+      }
+    },
+    "panda-props": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@pandacss/dev",
+        "version": "2.5.0"
+      }
+    },
+    "panda-recipe": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@pandacss/dev",
+        "version": "2.5.0"
+      }
+    },
+    "plumeria": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@plumeria/core",
+        "version": "22.3.3"
+      }
+    },
+    "plumeria-solid": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@plumeria/core",
+        "version": "22.3.3"
+      }
+    },
+    "styled-components": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "styled-components",
+        "version": "6.6.0"
+      }
+    },
+    "stylex": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@stylexjs/stylex",
+        "version": "0.19.2"
+      }
+    },
+    "stylex-layers": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@stylexjs/stylex",
+        "version": "0.19.2"
+      }
+    },
+    "stylex-solid": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@stylexjs/stylex",
+        "version": "0.19.2"
+      }
+    },
+    "tailwind-merge": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "tailwind-merge",
+        "version": "3.7.0"
+      }
+    },
+    "vanilla": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      }
+    },
+    "vanilla-solid": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      }
+    },
+    "yak-react": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@yak/react",
+        "version": "10.2.0"
+      }
+    },
+    "yak-react-css": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@yak/react",
+        "version": "10.2.0"
+      }
+    },
+    "yak-react-css-nofold": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@yak/react",
+        "version": "10.2.0"
+      }
+    },
+    "yak-react-nofold": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@yak/react",
+        "version": "10.2.0"
+      }
+    },
+    "yak-solid": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@yak/solid",
+        "version": "0.6.1"
+      }
+    },
+    "yak-solid-nofold": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@yak/solid",
+        "version": "0.6.1"
+      }
+    }
+  }
 }
