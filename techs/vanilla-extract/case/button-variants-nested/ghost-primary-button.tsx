@@ -1,7 +1,8 @@
 import React from "react";
+import clsx from "clsx";
 import { GhostButton } from "./ghost-button";
-import { ghostPrimaryButton } from "./ghost-primary-button.css";
+import * as styles from "./ghost-primary-button.css";
 
-export const GhostPrimaryButton = ({ children }: { children?: React.ReactNode }) => (
-  <GhostButton className={ghostPrimaryButton}>{children}</GhostButton>
+export const GhostPrimaryButton = ({ className, children }: { className?: string; children?: React.ReactNode }) => (
+  <GhostButton className={clsx(styles.ghostPrimaryButton, className)}>{children}</GhostButton>
 );
