@@ -1,6 +1,6 @@
 // vanilla-extract — a Tabs GROUP. The tab states map to class-name strings that
 // styles.css.ts exports at build time: the base tab, the active and disabled states, the
-// list, and the full-width variant whose child rules use globalStyle(). Default-exports
+// list, and the full-width variant. Default-exports
 // a single-instance render(i) (§6); the harness loops it.
 import React, { type FunctionComponent, type KeyboardEvent, type ReactNode } from "react";
 import { tab, tabActive, tabDisabled, tabItem, tablist, tablistFull } from "./styles.css";

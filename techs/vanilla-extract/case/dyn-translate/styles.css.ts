@@ -4,7 +4,7 @@ export const translateX = createVar();
 
 export const dynBase = style({
   display: "inline-block",
-  width: "8px",
-  height: "8px",
+  width: 8,
+  height: 8,
   transform: `translateX(${translateX})`,
 });

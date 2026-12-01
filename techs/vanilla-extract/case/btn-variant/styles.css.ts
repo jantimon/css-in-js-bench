@@ -1,25 +1,24 @@
 import { recipe } from "@vanilla-extract/recipes";
 
 // Variant groups emit in the order they are declared, and a later group wins at equal
-// specificity. `active` comes first, so the secondary and ghost colours beat the
+// specificity. `inactive` comes first, so the secondary and ghost colours beat the
 // inactive colours, as in the other lanes.
 export const button = recipe({
   base: {
     display: "inline-flex",
     alignItems: "center",
     justifyContent: "center",
-    borderRadius: "6px",
+    borderRadius: 6,
     padding: "8px 16px",
-    fontSize: "14px",
+    fontSize: 14,
     lineHeight: "20px",
     fontWeight: 500,
     backgroundColor: "#2563eb",
     color: "#ffffff",
   },
   variants: {
-    active: {
-      true: {},
-      false: { backgroundColor: "#d1d5db", color: "#6b7280" },
+    inactive: {
+      true: { backgroundColor: "#d1d5db", color: "#6b7280" },
     },
     variant: {
       primary: {},
@@ -28,7 +27,9 @@ export const button = recipe({
     },
     fullWidth: {
       true: { width: "100%" },
-      false: {},
     },
+  },
+  defaultVariants: {
+    variant: "primary",
   },
 });

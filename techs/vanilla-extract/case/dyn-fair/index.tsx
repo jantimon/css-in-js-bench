@@ -1,10 +1,11 @@
-// bench-strategy: inline-style
-// vanilla-extract — the value exists only at render time, so no build step can put it in
-// the sheet. The lane keeps one static class from styles.css.ts and passes the
-// per-instance transform as a plain inline style. Default-exports render(i) (§6); the
-// harness loops it.
+// bench-strategy: dynamic-style-fn
+// vanilla-extract — the documented path for a value that exists only at render time:
+// createVar() gives a scoped CSS variable, the static class reads it in `transform`, and
+// assignInlineVars() from @vanilla-extract/dynamic sets the value as an inline style.
+// This matches the dyn-translate lane. Default-exports render(i) (§6); the harness loops it.
 import React, { type FunctionComponent } from "react";
-import { dynBase } from "./styles.css";
+import { assignInlineVars } from "@vanilla-extract/dynamic";
+import { dynBase, translateX as translateXVar } from "./styles.css";
 
 interface P {
   translateX: number;
@@ -12,7 +13,7 @@ interface P {
 }
 
 const TranslatedDot: FunctionComponent<P> = ({ translateX, children }) => (
-  <div className={dynBase} style={{ transform: `translateX(${translateX}px)` }}>{children}</div>
+  <div className={dynBase} style={assignInlineVars({ [translateXVar]: `${translateX}px` })}>{children}</div>
 );
 
 export default (i: number) => {

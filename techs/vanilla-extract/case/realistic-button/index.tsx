@@ -1,12 +1,12 @@
-// vanilla-extract — the DenseButton. style() holds the base, the responsive flip, the
-// :active shadow, the WCAG ::before tap target and :disabled. styleVariants() holds the
-// primary and standard colours. The build turns both into plain class-name strings, so
-// a render only picks two strings. Default-exports a single-instance render(i) (§6).
+// vanilla-extract — the DenseButton. A base style holds the responsive flip, the :active
+// shadow, the WCAG ::before tap target and :disabled. styleVariants() composes it into a
+// primary and a standard class list at build time, so a render only picks one string.
+// Default-exports a single-instance render(i) (§6).
 //
 // realistic-button varies variant/disabled/icon by index: the button alternates
 // standard/primary, is disabled every 5th instance, and shows the icon on even instances.
 import React from "react";
-import { button, variant as variantClass, icon } from "./styles.css";
+import { button, icon } from "./styles.css";
 
 const Icon = () => (
   <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -19,7 +19,7 @@ export default (i: number) => {
   const disabled = i % 5 === 0;
   const hasIcon = i % 2 === 0;
   return (
-    <button type="button" className={`${button} ${variantClass[variant]}`} disabled={disabled}>
+    <button type="button" className={button[variant]} disabled={disabled}>
       {hasIcon && (
         <span className={icon} aria-hidden="true">
           <Icon />

@@ -13,7 +13,7 @@ interface P {
 }
 
 const Button: FunctionComponent<P> = ({ $active, $fullWidth, $variant, children }) => (
-  <button className={button({ active: !!$active, variant: $variant, fullWidth: !!$fullWidth })}>{children}</button>
+  <button className={button({ inactive: !$active, variant: $variant, fullWidth: $fullWidth })}>{children}</button>
 );
 
 export default (i: number) => {

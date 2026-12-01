@@ -1,7 +1,11 @@
-import { globalStyle, style } from "@vanilla-extract/css";
+import { style } from "@vanilla-extract/css";
 
 const desktop = "(min-width: 992px)";
 const anchors = "(anchor-name: --test)";
+
+// The full-width variant only changes the children of the list. Each child style
+// targets it with `${tablistFull} …&`, as the docs advise for rules about another class.
+export const tablistFull = style({});
 
 export const tabItem = style({
   display: "block",
@@ -9,74 +13,70 @@ export const tabItem = style({
   padding: 0,
   width: "min-content",
   flexShrink: 0,
-  minWidth: "40px",
+  minWidth: 40,
+  selectors: {
+    [`${tablistFull} > &`]: { flex: 1, display: "flex", justifyContent: "center" },
+  },
 });
-
-// An empty marker class. The base tab rule must come BEFORE the active rules in the
-// sheet (equal specificity), but its hover selector must name the active class. The
-// marker breaks that cycle: the tab reads it, and `tabActive` composes it later.
-const activeMarker = style({});
 
 export const tab = style({
   borderStyle: "none",
   position: "relative",
   display: "inline-flex",
   alignItems: "center",
-  fontSize: "16px",
+  fontSize: 16,
   lineHeight: "24px",
   letterSpacing: "0.01em",
   fontWeight: 400,
   cursor: "pointer",
   color: "rgba(0, 0, 0, 0.6)",
   backgroundColor: "transparent",
-  height: "40px",
+  height: 40,
   "@media": {
-    [desktop]: { fontSize: "14px", lineHeight: "20px" },
+    [desktop]: { fontSize: 14, lineHeight: "20px" },
   },
-  selectors: {
-    "&::after": {
-      content: '""',
-      position: "absolute",
-      bottom: 0,
-      left: 0,
-      right: 0,
-      borderBottom: "3px solid transparent",
-      transition: "opacity 150ms linear",
-    },
-    "&::before": {
-      position: "absolute",
-      content: '""',
-      width: "100%",
-      minWidth: "40px",
-      top: 0,
-      bottom: 0,
-      height: "100%",
-    },
-    "&:focus-visible": { outline: "none" },
-    "&:focus-visible::after": { borderBottom: "3px solid #007bc7" },
-    [`&:not(${activeMarker}):hover:not(:disabled)`]: { color: "#000" },
-    [`&:not(${activeMarker}):hover:not(:disabled)::after`]: { borderBottomColor: "#ddd" },
-    [`&:not(${activeMarker}):disabled`]: { color: "rgba(0, 0, 0, 0.26)", cursor: "default" },
+  "::after": {
+    content: '""',
+    position: "absolute",
+    bottom: 0,
+    left: 0,
+    right: 0,
+    borderBottom: "3px solid transparent",
+    transition: "opacity 150ms linear",
+  },
+  "::before": {
+    position: "absolute",
+    content: '""',
+    width: "100%",
+    minWidth: 40,
+    top: 0,
+    bottom: 0,
+    height: "100%",
+  },
+  ":focus-visible": { outline: "none" },
+  // tabActive is declared below, so that its rules win over the base tab at equal
+  // specificity. A getter reads it lazily: the docs' pattern for circular selectors.
+  get selectors() {
+    return {
+      "&:focus-visible::after": { borderBottom: "3px solid #007bc7" },
+      [`&:not(${tabActive}):hover:not(:disabled)`]: { color: "#000" },
+      [`&:not(${tabActive}):hover:not(:disabled)::after`]: { borderBottomColor: "#ddd" },
+      [`&:not(${tabActive}):disabled`]: { color: "rgba(0, 0, 0, 0.26)", cursor: "default" },
+      [`${tablistFull} &`]: { flex: 1 },
+    };
   },
 });
 
-export const tabActive = style([
-  activeMarker,
-  {
-    color: "#000",
-    "@supports": {
-      [anchors]: {
-        anchorName: "--active-tab",
-        selectors: {
-          "&::after": { borderBottomColor: "#ddd", opacity: 0 },
-        },
-      },
-    },
-    selectors: {
-      "&::after": { borderBottomColor: "#eeb524" },
+export const tabActive = style({
+  color: "#000",
+  "::after": { borderBottomColor: "#eeb524" },
+  "@supports": {
+    [anchors]: {
+      anchorName: "--active-tab",
+      "::after": { borderBottomColor: "#ddd", opacity: 0 },
     },
   },
-]);
+});
 
 export const tabDisabled = style({
   color: "rgba(0, 0, 0, 0.26)",
@@ -89,43 +89,26 @@ export const tablist = style({
   display: "flex",
   flexWrap: "nowrap",
   overflowX: "auto",
-  gap: "24px",
+  gap: 24,
   boxShadow: "inset 0 -1px 0 0 #ddd",
   margin: 0,
   padding: 0,
   listStyle: "none",
   scrollbarWidth: "none",
-  selectors: {
-    "&::-webkit-scrollbar": { display: "none" },
-  },
+  "::-webkit-scrollbar": { display: "none" },
   "@supports": {
     [anchors]: {
-      selectors: {
-        "&::before": {
-          content: '""',
-          position: "absolute",
-          bottom: 0,
-          positionAnchor: "--active-tab",
-          left: "anchor(left)",
-          right: "anchor(right)",
-          height: "3px",
-          backgroundColor: "#eeb524",
-          transition: "left 150ms ease-out, right 150ms ease-out",
-        },
+      "::before": {
+        content: '""',
+        position: "absolute",
+        bottom: 0,
+        positionAnchor: "--active-tab",
+        left: "anchor(left)",
+        right: "anchor(right)",
+        height: 3,
+        backgroundColor: "#eeb524",
+        transition: "left 150ms ease-out, right 150ms ease-out",
       },
     },
   },
-});
-
-export const tablistFull = style({});
-
-// style() only styles its own element. Rules for the children of the list go through
-// globalStyle(), the documented way to target descendants.
-globalStyle(`${tablistFull} > li`, {
-  flex: 1,
-  display: "flex",
-  justifyContent: "center",
-});
-globalStyle(`${tablistFull} button`, {
-  flex: 1,
 });
