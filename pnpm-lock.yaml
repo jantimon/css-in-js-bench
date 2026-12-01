@@ -361,6 +361,30 @@ importers:
         specifier: catalog:dev
         version: 19.3.1(react@19.3.1)
 
+  techs/vanilla-extract-sprinkles:
+    dependencies:
+      '@vanilla-extract/css':
+        specifier: 1.21.3
+        version: 1.21.3(babel-plugin-macros@3.1.0)
+      '@vanilla-extract/dynamic':
+        specifier: 2.1.5
+        version: 2.1.5
+      '@vanilla-extract/sprinkles':
+        specifier: 1.7.1
+        version: 1.7.1(@vanilla-extract/css@1.21.3(babel-plugin-macros@3.1.0))
+      '@vanilla-extract/vite-plugin':
+        specifier: 5.2.6
+        version: 5.2.6(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      clsx:
+        specifier: 2.1.1
+        version: 2.1.1
+      react:
+        specifier: catalog:dev
+        version: 19.3.1
+      react-dom:
+        specifier: catalog:dev
+        version: 19.3.1(react@19.3.1)
+
   techs/vanilla-solid:
     dependencies:
       '@solidjs/web':
@@ -2002,6 +2026,11 @@ packages:
 
   '@vanilla-extract/recipes@0.5.7':
     resolution: {integrity: sha512-Fvr+htdyb6LVUu+PhH61UFPhwkjgDEk8L4Zq9oIdte42sntpKrgFy90MyTRtGwjVALmrJ0pwRUVr8UoByYeW8A==}
+    peerDependencies:
+      '@vanilla-extract/css': ^1.0.0
+
+  '@vanilla-extract/sprinkles@1.7.1':
+    resolution: {integrity: sha512-2s44Y0pC6rm7VBCrJqj77ImqjxOkmLL5mtv16adMjuedHVHjAeJxFL8K8jg8kGM31IxX484ej1myQjv4qz5JLg==}
     peerDependencies:
       '@vanilla-extract/css': ^1.0.0
 
@@ -4944,6 +4973,10 @@ snapshots:
   '@vanilla-extract/private@1.0.9': {}
 
   '@vanilla-extract/recipes@0.5.7(@vanilla-extract/css@1.21.3(babel-plugin-macros@3.1.0))':
+    dependencies:
+      '@vanilla-extract/css': 1.21.3(babel-plugin-macros@3.1.0)
+
+  '@vanilla-extract/sprinkles@1.7.1(@vanilla-extract/css@1.21.3(babel-plugin-macros@3.1.0))':
     dependencies:
       '@vanilla-extract/css': 1.21.3(babel-plugin-macros@3.1.0)
 
