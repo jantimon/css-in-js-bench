@@ -469,7 +469,7 @@ async function main() {
                           {row.items.map((it) => (
                             <button type="button" className={"tech-pill" + (defaultOn.has(it.tech) ? " active" : "")} data-tech-filter={it.tech} data-engine={row.engine} data-group={g.group} data-floor={g.floor ? "1" : undefined} data-default-off={techs[it.tech].bench.defaultOff ? "1" : undefined} title={techs[it.tech].label} key={it.tech}>
                               <span className="tp-swatch" style={{ background: techs[it.tech].bench.color }} />
-                              <TechLabel tech={it.tech} label={it.short} />
+                              <TechLabel tech={it.tech} label={it.short} link={false} />
                             </button>
                           ))}
                         </div>
@@ -989,6 +989,8 @@ h1{margin:0 0 12px;font-size:30px;font-weight:750;letter-spacing:-.02em;display:
 .bar-label .tl-text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .tech-logo{width:14px;height:14px;object-fit:contain;vertical-align:-2px;border-radius:3px;flex:none}
 .tech-pill .tech-logo{width:13px;height:13px}
+.tl-link{color:inherit;text-decoration:none}
+.tl-link:hover,.tl-link:focus-visible{text-decoration:underline}
 .ed-file .tech-logo,.lc-legend .tech-logo{margin-right:5px}
 .bar-track{background:var(--raised);border-radius:5px;height:16px;overflow:hidden}
 .bar-fill{display:block;height:100%;border-radius:5px}
