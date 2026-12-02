@@ -4,7 +4,7 @@ import { defineConfig } from "@bamboocss/dev";
 // files and emits styled-system + the atomic sheet INTO this folder, so the build
 // needs nothing from outside. Unlike Panda, `css()` never runs at runtime here:
 // the @bamboocss/vite compiler replaces every call with its class-string literal
-// at build time; `bamboo cssgen` extracts the same rules from the same files.
+// at build time, and emits the rules for them.
 export default defineConfig({
   preflight: false, // apples-to-apples with Tailwind (preflight also off there)
   include: ["./case/**/*.{ts,tsx}"],
