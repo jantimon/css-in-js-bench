@@ -11,8 +11,8 @@
     "cssKind": "atomic"
   },
   "dependencies": {
-    "@bamboocss/dev": "1.64.11",
-    "@bamboocss/vite": "1.64.11",
+    "@bamboocss/dev": "1.66.0",
+    "@bamboocss/vite": "1.66.0",
     "react": "catalog:dev",
     "react-dom": "catalog:dev"
   }

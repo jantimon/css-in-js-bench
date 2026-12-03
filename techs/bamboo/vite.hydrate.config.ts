@@ -2,8 +2,7 @@
 // microbench build (so the client's compiled class strings match the SSR markup),
 // browser target over client-entry.tsx. This is the build a Bamboo app ships, so it runs
 // no Bamboo CLI: the plugin writes ./styled-system in its own buildStart and emits the
-// stylesheet through virtual:bamboo.css. bamboo.css is read only by ssr-entry.tsx's
-// sheet slice, so the microbench build writes it.
+// stylesheet through virtual:bamboo.css.
 import { browserStyles } from "../../scripts/browser-styles.ts";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
