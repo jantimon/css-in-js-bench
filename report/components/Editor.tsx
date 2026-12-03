@@ -66,7 +66,7 @@ export function Editor({ caseId, lanes, caseIds }: { caseId: string; lanes: Edit
             data-preview={l.preview ?? ""}
             data-missing={l.note ? "1" : undefined}
           >
-            <TechLabel tech={l.tech} label={l.label} />
+            <TechLabel tech={l.tech} label={l.label} link={false} />
           </button>
         ))}
       </div>
