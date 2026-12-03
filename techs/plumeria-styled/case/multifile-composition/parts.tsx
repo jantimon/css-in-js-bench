@@ -1,0 +1,194 @@
+// Plumeria (styled) — multifile-composition. The SAME Tabs as the tabs case, with the styled
+// primitives and styles moved into this module and only the workload left in index.tsx.
+// The style translation (`fullWidth` passed through `sx` instead of descendant selectors,
+// explicit compound states) is identical to the tabs case — see its header for why.
+import React, { type ButtonHTMLAttributes, type FunctionComponent, type KeyboardEvent, type ReactNode } from "react";
+import * as css from "@plumeria/core";
+import { styled } from "@plumeria/react";
+
+const desktop = "@media (min-width: 992px)";
+const anchor = "@supports (anchor-name: --test)";
+
+const List = styled.ul({
+  position: "relative",
+  display: "flex",
+  flexWrap: "nowrap",
+  gap: 24,
+  padding: 0,
+  margin: 0,
+  overflowX: "auto",
+  whiteSpace: "nowrap",
+  listStyle: "none",
+  scrollbarWidth: "none",
+  boxShadow: "inset 0 -1px 0 0 #ddd",
+  [anchor]: {
+    "::before": {
+      position: "absolute",
+      positionAnchor: "--active-tab",
+      right: "anchor(right)",
+      bottom: 0,
+      left: "anchor(left)",
+      height: 3,
+      content: '""',
+      backgroundColor: "#eeb524",
+      transition: "left 150ms ease-out, right 150ms ease-out"
+    }
+  }
+});
+
+const Item = styled.li({
+  display: "block",
+  flexShrink: 0,
+  width: "min-content",
+  minWidth: 40,
+  padding: 0,
+  margin: 0
+});
+
+const TabButton = styled.button({
+  position: "relative",
+  display: "inline-flex",
+  alignItems: "center",
+  height: 40,
+  fontSize: 16,
+  fontWeight: 400,
+  lineHeight: "24px",
+  letterSpacing: "0.01em",
+  backgroundColor: "transparent",
+  borderStyle: "none",
+  ":focus-visible": {
+    outline: "none"
+  },
+  "::after": {
+    position: "absolute",
+    right: 0,
+    bottom: 0,
+    left: 0,
+    content: '""',
+    borderBottomStyle: "solid",
+    borderBottomWidth: 3,
+    transition: "opacity 150ms linear"
+  },
+  "::before": {
+    position: "absolute",
+    top: 0,
+    bottom: 0,
+    width: "100%",
+    minWidth: 40,
+    height: "100%",
+    content: '""'
+  },
+  [desktop]: {
+    fontSize: 14,
+    lineHeight: "20px"
+  }
+});
+
+const styles = css.create({
+  itemFull: {
+    display: "flex",
+    flex: 1,
+    justifyContent: "center"
+  },
+  inactive: {
+    color: "rgba(0, 0, 0, 0.6)",
+    cursor: "pointer",
+    ":hover:not(:disabled)": {
+      color: "#000"
+    },
+    ":disabled": {
+      color: "rgba(0, 0, 0, 0.26)",
+      cursor: "default"
+    },
+    "::after": {
+      borderBottomColor: "transparent"
+    },
+    ":hover:not(:disabled)::after": {
+      borderBottomColor: "#ddd"
+    },
+    ":focus-visible::after": {
+      borderBottomColor: "#007bc7"
+    },
+  },
+  active: {
+    color: "#000",
+    "::after": {
+      borderBottomColor: "#eeb524"
+    },
+    ":focus-visible::after": {
+      borderBottomColor: "#007bc7"
+    },
+    [anchor]: {
+      anchorName: "--active-tab",
+      "::after": {
+        borderBottomColor: "#ddd",
+        opacity: 0
+      }
+    },
+  },
+  tabFull: {
+    flex: 1
+  },
+});
+
+const LABELS = ["Overview", "Specs", "Reviews", "Q&A", "Similar", "Deals", "Support", "More"];
+interface Group { id: number; count: number; activeIdx: number; fullWidth: boolean; disabledIdx: number; }
+interface ITabProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+  isActive?: boolean;
+  disabled?: boolean;
+  fullWidth?: boolean;
+}
+
+const Tab: FunctionComponent<ITabProps> = ({ isActive, disabled, fullWidth, ...props }) => (
+  <Item role="presentation" sx={fullWidth && styles.itemFull}>
+    <TabButton
+      {...props}
+      type="button"
+      role="tab"
+      disabled={disabled}
+      aria-selected={isActive}
+      tabIndex={isActive ? 0 : -1}
+      sx={[isActive ? styles.active : styles.inactive, fullWidth && styles.tabFull]}
+    />
+  </Item>
+);
+
+interface ITabsProps {
+  children: ReactNode;
+}
+
+const Tabs: FunctionComponent<ITabsProps> = ({ children }) => (
+  <List role="tablist" onKeyDown={handleKeyDown}>
+    {children}
+  </List>
+);
+
+const FullWidthTabs: FunctionComponent<ITabsProps> = ({ children }) => (
+  <List role="tablist" onKeyDown={handleKeyDown}>
+    {children}
+  </List>
+);
+
+// roving-tabindex keyboard navigation (identical behaviour to the styled lane)
+const queryTab = (el: Element | null | undefined) => el?.querySelector("button") ?? null;
+const firstTab = (list: HTMLUListElement) => queryTab(list.firstElementChild)?.focus();
+const lastTab = (list: HTMLUListElement) => queryTab(list.lastElementChild)?.focus();
+const nextTab = (list: HTMLUListElement) => {
+  const n = queryTab(document.activeElement?.parentElement?.nextElementSibling);
+  n ? n.focus() : firstTab(list);
+};
+const prevTab = (list: HTMLUListElement) => {
+  const p = queryTab(document.activeElement?.parentElement?.previousElementSibling);
+  p ? p.focus() : lastTab(list);
+};
+function handleKeyDown(event: KeyboardEvent<HTMLUListElement>) {
+  const node = event.currentTarget;
+  switch (event.key) {
+    case "ArrowRight": nextTab(node); break;
+    case "ArrowLeft": prevTab(node); break;
+    case "Home": event.preventDefault(); firstTab(node); break;
+    case "End": event.preventDefault(); lastTab(node); break;
+  }
+}
+
+export { Tab, Tabs, FullWidthTabs };
