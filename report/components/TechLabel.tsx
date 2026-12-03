@@ -48,6 +48,7 @@ export const TECH_ALIASES: Record<string, string> = {
   "stylex-solid": "stylex-solid",
   "cn-solid": "cn-solid",
   "plumeria-solid": "plumeria-solid",
+  "plumeria-styled": "plumeria-styled",
   "bamboo-solid": "bamboo-solid",
 };
 
