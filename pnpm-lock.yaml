@@ -19,9 +19,6 @@ catalogs:
       specifier: ^6.6.0
       version: 6.6.0
 
-patchedDependencies:
-  '@yak/solid@0.6.1': 02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f
-
 importers:
 
   .:
@@ -353,8 +350,8 @@ importers:
   techs/yak-react:
     dependencies:
       '@yak/react':
-        specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 10.2.2
+        version: 10.2.2(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -365,8 +362,8 @@ importers:
   techs/yak-react-css:
     dependencies:
       '@yak/react':
-        specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 10.2.2
+        version: 10.2.2(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -377,8 +374,8 @@ importers:
   techs/yak-react-css-nofold:
     dependencies:
       '@yak/react':
-        specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 10.2.2
+        version: 10.2.2(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -389,8 +386,8 @@ importers:
   techs/yak-react-nofold:
     dependencies:
       '@yak/react':
-        specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 10.2.2
+        version: 10.2.2(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -404,8 +401,8 @@ importers:
         specifier: 2.0.4
         version: 2.0.4(solid-js@2.0.4)
       '@yak/solid':
-        specifier: 0.6.1
-        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 0.7.0
+        version: 0.7.0(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       solid-js:
         specifier: 2.0.4
         version: 2.0.4
@@ -420,8 +417,8 @@ importers:
         specifier: 2.0.4
         version: 2.0.4(solid-js@2.0.4)
       '@yak/solid':
-        specifier: 0.6.1
-        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 0.7.0
+        version: 0.7.0(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       solid-js:
         specifier: 2.0.4
         version: 2.0.4
@@ -1986,8 +1983,8 @@ packages:
   '@vue/shared@3.5.41':
     resolution: {integrity: sha512-IOnwSCma8j+9xJT6b8H0dEYidC80NsYmNMlZxRsukYcSoGaDBohog5hDxzeUXdFeGWFA++vWvxqOmrr96VlqMA==}
 
-  '@yak/react@10.2.0':
-    resolution: {integrity: sha512-2kbRjqZMbPWvbZVZMG7+1+0E/CWeqopFe41UF9+cG5X1RZDksSzs4/vhQqn2nDbhj6KXm9Ecgx2Z9xmlwvlzSA==}
+  '@yak/react@10.2.2':
+    resolution: {integrity: sha512-OzKTM/nWyZ2OBBXkrL/wlGjtUqWjG2XQ8mJKd1QlKiYkoXuFRZapTvL0rlDpabGpcVCwe+Zpia7BsLIKQvtxBQ==}
     engines: {node: ^22.18.0 || >=23.6.0}
     peerDependencies:
       '@rsbuild/core': '>=2.0.0'
@@ -2007,22 +2004,19 @@ packages:
       vite:
         optional: true
 
-  '@yak/solid@0.6.1':
-    resolution: {integrity: sha512-GPtc/8PyFPXBP1OIlLYvUmZ6457sJvXXnE/077XSp6dcoZvLHxBXW61QllbU5aO/N8qQ41PFAZ+4mCp947dfnQ==}
+  '@yak/solid@0.7.0':
+    resolution: {integrity: sha512-SL8Zwu8CLFgm6VC71f4gAcdH/Ofl0it3H3yaxRdhLdZS0/GcFJuhjNyn7yIx8OJUEcNhC4bFD3XN9rMElo8ZhQ==}
     engines: {node: ^22.18.0 || >=23.6.0}
     peerDependencies:
-      '@solidjs/web': ^2.0.0-rc.15
-      solid-js: ^2.0.0-rc.15
+      '@solidjs/web': ^2.0.0
+      solid-js: ^2.0.0
       vite: '>=7.0.0'
     peerDependenciesMeta:
       vite:
         optional: true
 
-  '@yak/swc@10.2.0':
-    resolution: {integrity: sha512-uewOE5Oh9o08Es75qJ6yQC1uY+SQb3/h+G0WORdE9IGIalBoTUxSxRCsv/u3pByTKAuJXp/gmZ7DDhDHczOVug==}
-
-  '@yak/swc@10.2.1':
-    resolution: {integrity: sha512-P9OnGq/O6AfMQpoZzd2XAx+aLNkDvhqH0UJ1eDvYYihhzPNmwEGnLa/xxDmEZAnaQ6vX1TG7NvoXhtoeL7q4zA==}
+  '@yak/swc@10.2.2':
+    resolution: {integrity: sha512-eSv9GgILp0WGX18Z7dj9dOUWnzbFX9iPQFH8Wjr52DTA/2NtRTWWmp1UYru0XgSv998MWuGFz3fauJbO/hd3iQ==}
 
   acorn-walk@8.3.5:
     resolution: {integrity: sha512-HEHNfbars9v4pgpW6SO1KSPkfoS0xVOM/9UzkJltjlsHZmJasxg8aXkuZa7SMf8vKGIBhpUsPluQSqhJFCqebw==}
@@ -4762,34 +4756,30 @@ snapshots:
 
   '@vue/shared@3.5.41': {}
 
-  '@yak/react@10.2.0(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@yak/react@10.2.2(react@19.3.1)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@babel/parser': 8.1.3
       '@swc/core': 1.16.22
-      '@yak/swc': 10.2.0
+      '@yak/swc': 10.2.2
     optionalDependencies:
       react: 19.3.1
       vite: 8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  '@yak/solid@0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@yak/solid@0.7.0(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@babel/parser': 8.1.3
       '@solidjs/web': 2.0.4(solid-js@2.0.4)
       '@swc/core': 1.16.22
-      '@yak/swc': 10.2.1
+      '@yak/swc': 10.2.2
       solid-js: 2.0.4
     optionalDependencies:
       vite: 8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  '@yak/swc@10.2.0':
-    dependencies:
-      '@swc/counter': 0.1.3
-
-  '@yak/swc@10.2.1':
+  '@yak/swc@10.2.2':
     dependencies:
       '@swc/counter': 0.1.3
 

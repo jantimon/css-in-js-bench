@@ -12,7 +12,7 @@
     "defaultOff": true
   },
   "dependencies": {
-    "@yak/react": "10.2.0",
+    "@yak/react": "10.2.2",
     "react": "catalog:dev",
     "react-dom": "catalog:dev"
   }
