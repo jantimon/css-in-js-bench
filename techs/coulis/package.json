@@ -11,7 +11,7 @@
     "cssKind": "runtime"
   },
   "dependencies": {
-    "coulis": "0.24.1",
+    "coulis": "0.25.0",
     "react": "catalog:dev",
     "react-dom": "catalog:dev"
   }
