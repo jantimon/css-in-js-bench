@@ -16,7 +16,7 @@ export function logoFor(tech: string): string | null {
   if (tech === "vanilla" || tech === "vanilla-solid") return "assets/logos/vanilla.avif";
   if (tech === "styled-components") return "assets/logos/styled-components.avif";
   if (tech.startsWith("plumeria")) return "assets/logos/plumeria.avif";
-  if (tech === "coulis") return "assets/logos/coulis.svg";
+  if (tech === "coulis" || tech === "coulis-solid") return "assets/logos/coulis.svg";
   return null;
 }
 
@@ -34,7 +34,7 @@ export function homepageFor(tech: string): string | null {
   if (tech === "goober") return "https://goober.js.org/";
   if (tech === "styled-components") return "https://styled-components.com/";
   if (tech.startsWith("plumeria")) return "https://plumeria.dev/";
-  if (tech === "coulis") return "https://adbayb.github.io/coulis/";
+  if (tech === "coulis" || tech === "coulis-solid") return "https://adbayb.github.io/coulis/";
   return null;
 }
 
@@ -68,6 +68,7 @@ export const TECH_ALIASES: Record<string, string> = {
   "cn-solid": "cn-solid",
   "plumeria-solid": "plumeria-solid",
   "bamboo-solid": "bamboo-solid",
+  "coulis-solid": "coulis-solid",
 };
 
 // A technology's logo (when one is mapped) followed by its label text. The <img> is decorative

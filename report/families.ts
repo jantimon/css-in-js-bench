@@ -86,6 +86,7 @@ export const FAMILIES: Family[] = [
       { tech: "emotion", short: "Emotion" },
       { tech: "goober", short: "Goober" },
       { tech: "coulis", short: "Coulis" },
+      { tech: "coulis-solid", short: "Coulis" },
       { tech: "styled-components", short: "styled-components" },
     ],
   },

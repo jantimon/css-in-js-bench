@@ -1,0 +1,22 @@
+{
+  "name": "coulis-solid",
+  "description": "Coulis on Solid",
+  "private": true,
+  "type": "module",
+  "bench": {
+    "color": "#fb7185",
+    "versionOf": "coulis",
+    "buildPlugin": null,
+    "appStylesheet": null,
+    "cssKind": "runtime",
+    "framework": "solid"
+  },
+  "dependencies": {
+    "@solidjs/web": "2.0.4",
+    "coulis": "0.25.0",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1"
+  }
+}

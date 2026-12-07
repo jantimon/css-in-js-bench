@@ -28,7 +28,7 @@ before a report is built.
 React: @yak/react (styled API and css prop, with and without static folding),
 styled-components, Emotion, Goober, Coulis, StyleX, Panda (css fn, style props, recipe), Bamboo,
 Plumeria, Tailwind through `cn` and tailwind-merge, and hand-written CSS as the baseline.
-Solid 2: @yak/solid, StyleX, Plumeria, `cn` and hand-written CSS.
+Solid 2: @yak/solid, StyleX, Plumeria, Coulis, `cn` and hand-written CSS.
 
 ## More
 
