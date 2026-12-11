@@ -1,0 +1,20 @@
+{
+  "name": "plumeria-styled",
+  "description": "@plumeria/react (styled API)",
+  "private": true,
+  "type": "module",
+  "bench": {
+    "color": "#c2410c",
+    "versionOf": "@plumeria/react",
+    "buildPlugin": "plumeria",
+    "appStylesheet": null,
+    "cssKind": "atomic"
+  },
+  "dependencies": {
+    "@plumeria/core": "22.7.5",
+    "@plumeria/react": "22.7.5",
+    "@plumeria/unplugin": "22.7.5",
+    "react": "catalog:dev",
+    "react-dom": "catalog:dev"
+  }
+}
