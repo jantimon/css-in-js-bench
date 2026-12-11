@@ -12,8 +12,8 @@
     "framework": "solid"
   },
   "dependencies": {
-    "@plumeria/core": "22.3.3",
-    "@plumeria/unplugin": "22.3.3",
+    "@plumeria/core": "22.7.5",
+    "@plumeria/unplugin": "22.7.5",
     "@solidjs/web": "2.0.4",
     "solid-js": "2.0.4"
   },
