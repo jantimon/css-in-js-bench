@@ -11,8 +11,8 @@
     "cssKind": "atomic"
   },
   "dependencies": {
-    "@plumeria/core": "22.3.3",
-    "@plumeria/unplugin": "22.3.3",
+    "@plumeria/core": "22.7.5",
+    "@plumeria/unplugin": "22.7.5",
     "react": "catalog:dev",
     "react-dom": "catalog:dev"
   }
