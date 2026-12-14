@@ -12,8 +12,8 @@
     "framework": "solid"
   },
   "dependencies": {
-    "@bamboocss/dev": "1.67.2",
-    "@bamboocss/vite": "1.67.2",
+    "@bamboocss/dev": "1.67.4",
+    "@bamboocss/vite": "1.67.4",
     "@solidjs/web": "2.0.4",
     "solid-js": "2.0.4"
   },
