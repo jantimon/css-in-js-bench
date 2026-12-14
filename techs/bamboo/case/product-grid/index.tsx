@@ -9,10 +9,11 @@ import { css, cx } from "styled-system/css";
 // :focus-visible rings, WCAG min-target-size ::before pseudo-elements on the tap
 // targets, reduced-motion handling, a container query per tile, and a11y
 // semantics. The @bamboocss/vite compiler replaces every css() call with its
-// class-string literal at build time; only the cx() joins for the conditional
-// variants run per render. The one dynamic value (rating bar width) is applied
-// via an inline style, exactly like the vanilla/idiomatic lanes — Bamboo rejects
-// open runtime values at build time.
+// class-string literal at build time, and each cx() with one literal or, where a
+// variant is conditional, a ternary between two, so no cx() join runs per render.
+// The one dynamic value (rating bar width) is applied via an inline style,
+// exactly like the vanilla/idiomatic lanes — Bamboo rejects open runtime values
+// at build time.
 
 // --- shared layers ---------------------------------------------------------
 
