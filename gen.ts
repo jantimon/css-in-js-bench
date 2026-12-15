@@ -146,6 +146,10 @@ async function buildTech(tech: string, measurement: Measurement): Promise<SsrMod
 // iteration, so one lane's garbage, or a major GC, does not land in a random sample.
 setFlagsFromString("--expose-gc");
 const gc = runInNewContext("gc") as () => void;
+// Each render's HTML is encoded to bytes, as a server does to send the response.
+// renderToString returns a lazily concatenated string; reading .length does not flatten
+// it, so without the encode only lanes whose renderHtml reads the markup (runtime CSS
+// collection) would pay for assembling it.
 let sink = 0; // keeps each render's result observable
 
 function microbench(renderHtml: RenderHtmlFn, caseId: string, n: number): number[] {
@@ -158,7 +162,7 @@ function microbench(renderHtml: RenderHtmlFn, caseId: string, n: number): number
     timestampProvider: "hrtimeNow",
     throws: true,
   });
-  bench.add(caseId, () => void (sink += renderHtml(caseId, n).length), { beforeEach: gc });
+  bench.add(caseId, () => void (sink += Buffer.byteLength(renderHtml(caseId, n))), { beforeEach: gc });
   const [task] = bench.runSync();
   const result = task.result;
   if (!("latency" in result) || !result.latency.samples) throw new Error(`${caseId}: tinybench returned no samples (${result.state})`);
@@ -177,7 +181,7 @@ function nsweepSample(mod: SsrModule, caseId: string): NsweepSample[] {
     const walls: number[] = [];
     for (let it = 0; it < iters; it++) {
       const t0 = process.hrtime.bigint();
-      render(caseId, n);
+      sink += Buffer.byteLength(render(caseId, n)); // encode, as in microbench
       walls.push(Number(process.hrtime.bigint() - t0) / 1e6);
     }
     return { n, ms: Math.round(median(walls) * 1000) / 1000 };
