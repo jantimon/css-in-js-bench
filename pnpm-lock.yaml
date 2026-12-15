@@ -462,6 +462,38 @@ importers:
         specifier: 3.0.1
         version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
+  techs/yak-solid-css:
+    dependencies:
+      '@solidjs/web':
+        specifier: 2.0.4
+        version: 2.0.4(solid-js@2.0.4)
+      '@yak/solid':
+        specifier: 0.6.1
+        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      solid-js:
+        specifier: 2.0.4
+        version: 2.0.4
+    devDependencies:
+      '@solidjs/vite-plugin':
+        specifier: 3.0.1
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+
+  techs/yak-solid-css-nofold:
+    dependencies:
+      '@solidjs/web':
+        specifier: 2.0.4
+        version: 2.0.4(solid-js@2.0.4)
+      '@yak/solid':
+        specifier: 0.6.1
+        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      solid-js:
+        specifier: 2.0.4
+        version: 2.0.4
+    devDependencies:
+      '@solidjs/vite-plugin':
+        specifier: 3.0.1
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+
   techs/yak-solid-nofold:
     dependencies:
       '@solidjs/web':

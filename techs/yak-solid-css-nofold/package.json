@@ -1,0 +1,23 @@
+{
+  "name": "yak-solid-css-nofold",
+  "description": "@yak/solid (css prop, optimization off)",
+  "private": true,
+  "type": "module",
+  "bench": {
+    "color": "#c084fc",
+    "versionOf": "@yak/solid",
+    "buildPlugin": "yak",
+    "appStylesheet": null,
+    "cssKind": "extracted",
+    "framework": "solid",
+    "defaultOff": true
+  },
+  "dependencies": {
+    "@solidjs/web": "2.0.4",
+    "@yak/solid": "0.6.1",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1"
+  }
+}

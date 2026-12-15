@@ -118,7 +118,7 @@ const COMPONENT_PACKAGES = new Set([
   "panda", "panda-props", "panda-recipe", // lib is @pandacss/dev (+ generated styled-system)
   "bamboo", "bamboo-solid", // lib is @bamboocss/* (+ generated styled-system)
   "yak-react", "yak-react-nofold", "yak-react-css", "yak-react-css-nofold", // lib is @yak/react
-  "yak-solid", "yak-solid-nofold", // lib is @yak/solid (no npm package named yak-solid)
+  "yak-solid", "yak-solid-nofold", "yak-solid-css", "yak-solid-css-nofold", // lib is @yak/solid (no npm package named yak-solid)
   "cn-solid", // lib is cn (no npm package named cn-solid)
   "vanilla", "vanilla-solid", // no styling library
 ]);
