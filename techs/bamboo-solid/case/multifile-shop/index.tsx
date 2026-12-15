@@ -3,8 +3,10 @@
 // product data), laid out the way a design system ships it: the Bamboo React lane's style
 // modules unchanged (shared fragments in tokens.ts, a base button in button.ts, the
 // primitives split by role over layout / controls / text) over the vanilla-solid lane's
-// tile. An imported class is a binding here, as in the vanilla-solid lane; a cx() over
-// imported classes is read across the module boundary and compiled to its literal.
+// tile. The build reads the imported classes across the module boundary: an element's
+// class lands in Solid's template as a literal (the vanilla-solid lane's imported
+// constant stays a runtime binding), a cx() over them compiles to one literal or a
+// choice between two, and the style modules leave the bundle.
 // @ts-nocheck
 import { cx } from "styled-system/css";
 import { buttonBase } from "./button";

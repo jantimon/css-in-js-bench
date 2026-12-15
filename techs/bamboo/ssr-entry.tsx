@@ -18,7 +18,9 @@ const renders = import.meta.glob<{ default: RenderCase }>("./case/*/index.tsx", 
 // The sheet this build emitted, with the same rules as the one the client build ships. Only the
 // plugin's sheet styles the markup: a production build writes a class string as one compound
 // class (`_z8wXqn7`) standing for its atoms, and adds it beside each atom's selector, in the
-// atom's own rule, while it prunes the sheet. A `bamboo cssgen` sheet holds the atoms alone.
+// atom's own rule, while it prunes the sheet. Where that leaves a compound's rules in a cascade
+// sublayer naming no atom, it merges them into one, unless their order there decides a value.
+// A `bamboo cssgen` sheet holds the atoms alone.
 function emittedSheet(): string {
   const assets = new URL("./assets/", import.meta.url);
   const sheets = readdirSync(assets).filter((file) => file.endsWith(".css"));

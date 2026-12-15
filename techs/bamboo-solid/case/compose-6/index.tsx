@@ -1,7 +1,9 @@
 // bench-strategy: compose-depth
 // Bamboo Solid — compose-6, the depth-sweep upper bracket: the compose-3 wrapper chain
 // extended three more levels (L3–L5). Every css() call is compiled to its class-string
-// literal; what remains per render is SIX cx() joins forwarding the class down.
+// literal, and the build writes the chain out where it is used: the page renders one
+// <button> in Solid's static template, with one class composed from all six levels, so
+// no component or cx() join runs per render.
 import type { JSX } from "@solidjs/web";
 import { css, cx } from "styled-system/css";
 

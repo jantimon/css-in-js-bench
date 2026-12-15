@@ -1,7 +1,9 @@
 // bench-strategy: compose-depth
 // Bamboo — compose-6, the depth-sweep upper bracket: the compose-3 wrapper chain
 // extended three more levels (L3–L5). Every css() call is compiled to its class-string
-// literal; what remains per render is SIX cx() string joins forwarding className down.
+// literal, and the build writes the chain out where it is used: the page renders one
+// <button> with one class composed from all six levels, so no component or cx() join
+// runs per render.
 // Default-exports a single-instance render(i) (§6); the harness loops it.
 import React from 'react';
 import { css, cx } from 'styled-system/css';

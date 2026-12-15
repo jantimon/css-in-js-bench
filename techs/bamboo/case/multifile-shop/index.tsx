@@ -2,8 +2,10 @@
 // Bamboo — multifile-shop. The SAME tile as product-grid (same DOM, same CSS, same
 // product data), laid out the way a design system ships it: shared fragments in
 // tokens.ts, a base button in button.ts, and the primitives split by role over
-// layout / controls / text. Bamboo folds css() to class literals; cx() joins the
-// classes from these modules at runtime.
+// layout / controls / text. Bamboo folds css() to class literals and reads them
+// across the module boundary: an element's class is written as a literal, a cx()
+// over them compiles to one literal or a choice between two, and the style modules
+// leave the bundle.
 // @ts-nocheck
 import React, { type FunctionComponent } from "react";
 import { cx } from "styled-system/css";

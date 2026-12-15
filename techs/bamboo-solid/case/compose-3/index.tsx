@@ -1,7 +1,9 @@
 // bench-strategy: compose-depth
 // Bamboo Solid — compose-3 as a REAL 3-level wrapper chain: three Solid components, each
 // joining its own precompiled class with the one handed down through cx(), as the
-// vanilla-solid lane joins strings.
+// vanilla-solid lane joins strings. The build writes the chain out where it is used: the
+// page renders one <button> in Solid's static template, with one class composed from all
+// three levels.
 import type { JSX } from "@solidjs/web";
 import { css, cx } from "styled-system/css";
 

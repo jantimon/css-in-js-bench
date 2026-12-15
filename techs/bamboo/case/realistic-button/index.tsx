@@ -1,7 +1,8 @@
 // Bamboo port of the DenseButton. Every rule is a STATIC css() object literal; the
-// compiler replaces each call with its class-string literal at build time, so per
-// render only the cx() join runs. The variant/disabled conditionals choose between
-// precompiled class strings at the call site, never injecting dynamic values.
+// compiler replaces each call with its class-string literal at build time, and the
+// cx() over the variant with a ternary between two finished class strings, so no
+// cx() join runs per render and no dynamic value is injected; buttonBase styles the
+// disabled state off the attribute.
 // Default-exports a single-instance render(i) (§6).
 import React from "react";
 import { css, cx } from "styled-system/css";
