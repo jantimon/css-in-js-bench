@@ -1,0 +1,3 @@
+Sprinkles generates a fixed set of atomic classes at build time, one for each property, value and condition in its config. At render time, `sprinkles()` only looks up a class that already exists, so a `transform` built from each component's index has no class to find. A Sprinkles atom cannot hold a value that the build did not list.
+
+The docs say the same: "The runtime is only used to look up pre-existing class names. All styles are still generated at build time!" ([Sprinkles](https://vanilla-extract.style/documentation/packages/sprinkles/)). The inline-style path is what `dyn-fair` measures, and this lane takes part there. The `vanilla-extract` lane measures `createVar()` with `assignInlineVars()` here.
