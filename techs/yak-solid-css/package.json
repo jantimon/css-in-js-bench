@@ -1,0 +1,22 @@
+{
+  "name": "yak-solid-css",
+  "description": "@yak/solid (css prop)",
+  "private": true,
+  "type": "module",
+  "bench": {
+    "color": "#86198f",
+    "versionOf": "@yak/solid",
+    "buildPlugin": "yak",
+    "appStylesheet": null,
+    "cssKind": "extracted",
+    "framework": "solid"
+  },
+  "dependencies": {
+    "@solidjs/web": "2.0.4",
+    "@yak/solid": "0.6.1",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1"
+  }
+}

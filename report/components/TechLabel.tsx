@@ -45,6 +45,8 @@ export const TECH_ALIASES: Record<string, string> = {
   "vanilla-solid": "vanilla-solid",
   "yak-solid": "yak-solid",
   "yak-solid-nofold": "yak-solid-nofold",
+  "yak-solid-css": "yak-solid-css",
+  "yak-solid-css-nofold": "yak-solid-css-nofold",
   "stylex-solid": "stylex-solid",
   "cn-solid": "cn-solid",
   "plumeria-solid": "plumeria-solid",
