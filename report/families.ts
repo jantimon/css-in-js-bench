@@ -45,6 +45,8 @@ export const FAMILIES: Family[] = [
       { tech: "yak-react-css-nofold", short: "css-prop, no fold" },
       { tech: "yak-solid", short: "styled" },
       { tech: "yak-solid-nofold", short: "styled, no fold" },
+      { tech: "yak-solid-css", short: "css-prop" },
+      { tech: "yak-solid-css-nofold", short: "css-prop, no fold" },
     ],
   },
   {
@@ -78,6 +80,13 @@ export const FAMILIES: Family[] = [
     items: [
       { tech: "plumeria", short: "sx" },
       { tech: "plumeria-solid", short: "sx" },
+    ],
+  },
+  {
+    group: "vanilla-extract",
+    items: [
+      { tech: "vanilla-extract", short: "style" },
+      { tech: "vanilla-extract-sprinkles", short: "Sprinkles" },
     ],
   },
   {
