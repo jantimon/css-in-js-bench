@@ -34,7 +34,7 @@ importers:
         version: 1.65.1
       '@vitejs/plugin-react':
         specifier: ^6.3.0
-        version: 6.3.0(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 6.3.0(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       autocannon:
         specifier: ^9.0.0
         version: 9.0.0
@@ -64,16 +64,16 @@ importers:
         version: 4.23.15
       vite:
         specifier: ^8.3.8
-        version: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+        version: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
 
   techs/bamboo:
     dependencies:
       '@bamboocss/dev':
-        specifier: 1.64.11
-        version: 1.64.11
+        specifier: 1.66.0
+        version: 1.66.0
       '@bamboocss/vite':
-        specifier: 1.64.11
-        version: 1.64.11(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 1.66.0
+        version: 1.66.0(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -84,11 +84,11 @@ importers:
   techs/bamboo-solid:
     dependencies:
       '@bamboocss/dev':
-        specifier: 1.64.11
-        version: 1.64.11
+        specifier: 1.66.0
+        version: 1.66.0
       '@bamboocss/vite':
-        specifier: 1.64.11
-        version: 1.64.11(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 1.66.0
+        version: 1.66.0(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       '@solidjs/web':
         specifier: 2.0.4
         version: 2.0.4(solid-js@2.0.4)
@@ -98,7 +98,7 @@ importers:
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
   techs/cn:
     dependencies:
@@ -126,7 +126,7 @@ importers:
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
   techs/coulis:
     dependencies:
@@ -216,7 +216,7 @@ importers:
         version: 22.3.3
       '@plumeria/unplugin':
         specifier: 22.3.3
-        version: 22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -231,7 +231,7 @@ importers:
         version: 22.3.3
       '@plumeria/unplugin':
         specifier: 22.3.3
-        version: 22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       '@solidjs/web':
         specifier: 2.0.4
         version: 2.0.4(solid-js@2.0.4)
@@ -241,7 +241,7 @@ importers:
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
   techs/styled-components:
     dependencies:
@@ -311,7 +311,7 @@ importers:
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
   techs/tailwind-merge:
     dependencies:
@@ -350,7 +350,7 @@ importers:
         version: 0.5.7(@vanilla-extract/css@1.21.3(babel-plugin-macros@3.1.0))
       '@vanilla-extract/vite-plugin':
         specifier: 5.2.6
-        version: 5.2.6(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 5.2.6(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -374,7 +374,7 @@ importers:
         version: 1.7.1(@vanilla-extract/css@1.21.3(babel-plugin-macros@3.1.0))
       '@vanilla-extract/vite-plugin':
         specifier: 5.2.6
-        version: 5.2.6(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 5.2.6(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -396,13 +396,13 @@ importers:
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
   techs/yak-react:
     dependencies:
       '@yak/react':
         specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -414,7 +414,7 @@ importers:
     dependencies:
       '@yak/react':
         specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -426,7 +426,7 @@ importers:
     dependencies:
       '@yak/react':
         specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -438,7 +438,7 @@ importers:
     dependencies:
       '@yak/react':
         specifier: 10.2.0
-        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -453,14 +453,14 @@ importers:
         version: 2.0.4(solid-js@2.0.4)
       '@yak/solid':
         specifier: 0.6.1
-        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       solid-js:
         specifier: 2.0.4
         version: 2.0.4
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
   techs/yak-solid-nofold:
     dependencies:
@@ -469,14 +469,14 @@ importers:
         version: 2.0.4(solid-js@2.0.4)
       '@yak/solid':
         specifier: 0.6.1
-        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       solid-js:
         specifier: 2.0.4
         version: 2.0.4
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        version: 3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
 
 packages:
 
@@ -601,33 +601,33 @@ packages:
     resolution: {integrity: sha512-eBREGwDHRPHtdsg44t071GE2KRDEuJrf0J2uT5/qvJPB2+pfPZOKlx93dMZOFkE7QW5G0JWoczySD7a01Jf0iw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@bamboocss/config@1.64.11':
-    resolution: {integrity: sha512-Qn0FCslpCnIWLKeeUfScpy+6qWcbu3/ux+9lmvk9K3EcOlOVH960Wx1qPIHgT6z7LlUZFvoacZmq5rL9r+zrLg==}
+  '@bamboocss/config@1.66.0':
+    resolution: {integrity: sha512-2wrRpEEv9Mb17Ps2r+whJT3n9o7nw17bvLtMugy7/v5dVANY+L/1PG+LQYeslFZ2OJz/jyu+ZBCeXY82OTyhkA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/core@1.64.11':
-    resolution: {integrity: sha512-Phk5Gwiqi6P2t8zYjlFaWvEjuO+gPNcAncLDoU2LlyyLFUz5Qvro1FMfaPrrwrCXjaNfPHV8aBvxI5tlNsMLgg==}
+  '@bamboocss/core@1.66.0':
+    resolution: {integrity: sha512-v4iXsO8N0Ja5TYU/lU0PaZzSJ6LJ0KEo4qnFYkiCUe/gdDBVRhxA5nK83rgVfsVISC9MeAZ93j8n7WtuOSNtAg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/dev@1.64.11':
-    resolution: {integrity: sha512-DQlFHPS0ag/DEaP2kVIoxc95ImwVP+X8P6S9eWhSPnHVkOEDFoBxa98CpYvNqdgmNlnJIBVlW3SAS+qn43yvBg==}
+  '@bamboocss/dev@1.66.0':
+    resolution: {integrity: sha512-SEXmbyUw8S1rHJiZA9sNoLySnIB4NsepgM+k5OpBpXzOt9R2lrVJiCv7+fdoO5uUf/2SgOV/3FBcLyhrX9GWng==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@bamboocss/generator@1.64.11':
-    resolution: {integrity: sha512-UfrAJJQ+jmmR7Yk5sl+fyRVUxTYQuhgSFtTI1ctbJ+pAbQTubXz/Tlz11/tNwz5zR1Q0t8qDCykNwrfx30xA8w==}
+  '@bamboocss/generator@1.66.0':
+    resolution: {integrity: sha512-1U93iUioF9AmmGuh7D88Zg08jdPBdskFtmmqvqefcJhcIj0jpX0rYIejxMKkFkMyWb8U1oDt3cvJBzkb8HjNjA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/is-valid-prop@1.64.11':
-    resolution: {integrity: sha512-JhTN7ZATX52rx2R8DBn7Cr/+d/I39BItkB2VbgdsH7sjS3CHTmUkkT+fb0XqWR3NE4bKOnkLpmgtIYh6l2iqHA==}
+  '@bamboocss/is-valid-prop@1.66.0':
+    resolution: {integrity: sha512-4fIeTvyRtHElGs7ArFXNH4PH2UFUVvcPDw6zgajZJiPW+6e4IndcXZWKO/MYxgBFK7/qWVwLOfxo1P7GlRAnLg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/logger@1.64.11':
-    resolution: {integrity: sha512-318CpHZJTCyS63BloQQxdfu/GAMOiMgfiDHoGbeaLID94TCX3IGwagnciKEyDnj1K+KLmIVh9wacHNgyEttPvg==}
+  '@bamboocss/logger@1.66.0':
+    resolution: {integrity: sha512-qqqwoPeOyp4q6OITObkHjrCELwM0h9Lne9rywjSKF3wRtxFRMBcFqOVERVlUn4w1RYV9jn22BS8BQHnpC2nTFw==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/node@1.64.11':
-    resolution: {integrity: sha512-P8bpI8G38A+JiDUNUvhCzZjF6FRtUF50IISkQ8vOCuzClr1L1ZiALpnjqwoZWO5+Y42WG1oZ4rnLRNtfNzmXyg==}
+  '@bamboocss/node@1.66.0':
+    resolution: {integrity: sha512-rC7zd2BBlnQ01en8SQ4P3y2vJ8Gmg4sp48aQeCsDzsPrG8sZ/X+aeWmkl9FLZeg2jVHZQ73yXIAg7/ka9Xdg/g==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@astrojs/compiler': '>=2'
@@ -638,8 +638,8 @@ packages:
       '@astrojs/compiler-rs':
         optional: true
 
-  '@bamboocss/plugin-svelte@1.64.11':
-    resolution: {integrity: sha512-B2xbSp0N0n/ai8Wwb3UThaLsz7PwlnYcPJftrM2UEqHX0ZxClHEd/HIe0uylGehwRz+injvVyTDjODwjsfglXQ==}
+  '@bamboocss/plugin-svelte@1.66.0':
+    resolution: {integrity: sha512-vZPUCy0M/8sRfwUt8CgLCKzBOhortQVllIZeZrrBIx3z9CYvC/IRMjx7TKcgDHx/o1tZQt+/ysiNVtVWrwt8jw==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       svelte: '>=5'
@@ -647,36 +647,36 @@ packages:
       svelte:
         optional: true
 
-  '@bamboocss/plugin-vue@1.64.11':
-    resolution: {integrity: sha512-4V2aWHq5eeFXndOC1ADj7qTsq8/H2DIPoRU1tK416XNBH011D3EZR06anAhaNqzxJ693xeNyc/tCLyUW/oRWEw==}
+  '@bamboocss/plugin-vue@1.66.0':
+    resolution: {integrity: sha512-T/5ANUNDM+Xv7vH8v+vcB7rX7TfMwIuzxQdLMNlOHSEdK1GlZCV9Qxvg5rimIHtCFqa3vsW6ugYW4M2S49SMTA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/preset-bamboo@1.64.11':
-    resolution: {integrity: sha512-5NP4CnOgsSzN5y7dvV0lEH6cH2C+8geaMXZr7may4g0PepkaNKRaE0aSKw8HK27HdLT3aP7EdDzhctip+0AtOA==}
+  '@bamboocss/preset-bamboo@1.66.0':
+    resolution: {integrity: sha512-4EIr/V7JKeT28OZPhlb3dHgdsVrIFDi+ujYTr2ABRB/KxUzzz1ESd6zDah1tA3hsRVgLuOszve2vGhiVRF3IUA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/preset-base@1.64.11':
-    resolution: {integrity: sha512-NbNw6+gKuMKDtOqeLhIQqHwUqM35wbJQovCNtrcsnlk4FPe0kpHaO2IUR1QZ7PWgVBJXDAYx6Ut5K6Y2Wcs3bA==}
+  '@bamboocss/preset-base@1.66.0':
+    resolution: {integrity: sha512-AvBXXvyKsgTeqnkdOm6gBsR0catoOE3Kv0wlXrfteBWdr6Y0OPP6Fr6spmg2u/ZNYz6AdZllOZAeRzdKMIRlgw==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/reporter@1.64.11':
-    resolution: {integrity: sha512-4nXe33fwIiXRBf+g1SHywcuBapkDw+Fgrpk83iO/gW6XS09UB8RlXQ5MjRPcoUqFvazYO9PG68AlvvoiNyUSKw==}
+  '@bamboocss/reporter@1.66.0':
+    resolution: {integrity: sha512-Wlg2LicgaKUVRfgisDm1xmtSYkoh5xK4RsGC8uaAOatl3i2HMAAb3fkx+w02PItPx4N/llL4B6wPs01fGj2aQA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/shared@1.64.11':
-    resolution: {integrity: sha512-yYJqlhGJ3+Qs6mEtHT/ORcXBP8FfAiPMFSgpOJISESHEACJAXYPG4eWqHA3iC+60cY6xkfj/+6VMBceG7xHxtg==}
+  '@bamboocss/shared@1.66.0':
+    resolution: {integrity: sha512-6E0vwFBrbOQYGfYumYZwwYkz9NdMIeuwI8FyMe/JslPoUiwR0xm/fgHInjtUB8kz7BjIX07o8OCV5eIzWoY9wg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/token-dictionary@1.64.11':
-    resolution: {integrity: sha512-6cX0oxa9tc8780uUiE+G7a0pLxD6L3vG4hoeQIlpktSKzwt0lRYUROfjyNehscOgRjWzTbN/fZ1Zs2NEgaL5wA==}
+  '@bamboocss/token-dictionary@1.66.0':
+    resolution: {integrity: sha512-2ZKQIec0c11MgDdlxfePoQo/8ZvWyvHTZHNbPFLZt1TJrwlmkcaVp8XfgOgyR5+h3rEZxVZG0iBr1frFG6jYKg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/types@1.64.11':
-    resolution: {integrity: sha512-UhS52JjEsnyRPqAASdG0ICJWl73cyQdlY4u867fThLg+ETWoTK4PNLCrhEl2j9wv2EwS2l2g6I1IPq+lzswWKQ==}
+  '@bamboocss/types@1.66.0':
+    resolution: {integrity: sha512-Z+2TxdKVSMJZRIxCeDV69Muzcd08D7nTfBjBPhdeLU3NgzBXA3dQ7q+JPiskRqVlXGr/DFRrj44gn9GyWF7Q7A==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/vite@1.64.11':
-    resolution: {integrity: sha512-2DahsLp6A9asXm0rLWjWWLsg0nJL8wD+Iqe/1oicUmD6qTzvpq90eZa0UPxO2lAI9D/hFIS+ji5+S9hxh3PTjw==}
+  '@bamboocss/vite@1.66.0':
+    resolution: {integrity: sha512-+CLKC4xPMuGN31j4xmVeJjqDBGZEzn9sZWPrk6graEU7219My4E24SSGkdpu3hbm2mgqKN3D9Mj349x8VYyEOg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       vite: '>=5'
@@ -1991,8 +1991,8 @@ packages:
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
@@ -3737,25 +3737,25 @@ snapshots:
       '@babel/helper-string-parser': 8.1.3
       '@babel/helper-validator-identifier': 8.0.6
 
-  '@bamboocss/config@1.64.11':
+  '@bamboocss/config@1.66.0':
     dependencies:
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/preset-bamboo': 1.64.11
-      '@bamboocss/preset-base': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/preset-bamboo': 1.66.0
+      '@bamboocss/preset-base': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/types': 1.66.0
       esbuild: 0.27.7
       escalade: 3.2.0
       get-tsconfig: 4.13.0
       microdiff: 1.5.0
 
-  '@bamboocss/core@1.64.11':
+  '@bamboocss/core@1.66.0':
     dependencies:
-      '@bamboocss/is-valid-prop': 1.64.11
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/token-dictionary': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/is-valid-prop': 1.66.0
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/token-dictionary': 1.66.0
+      '@bamboocss/types': 1.66.0
       browserslist: 4.28.7
       css-tree: 3.2.1
       lodash.merge: 4.6.2
@@ -3767,15 +3767,15 @@ snapshots:
       postcss-selector-parser: 7.1.5
       ts-pattern: 5.9.0
 
-  '@bamboocss/dev@1.64.11':
+  '@bamboocss/dev@1.66.0':
     dependencies:
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/node': 1.64.11
-      '@bamboocss/preset-bamboo': 1.64.11
-      '@bamboocss/preset-base': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/token-dictionary': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/node': 1.66.0
+      '@bamboocss/preset-bamboo': 1.66.0
+      '@bamboocss/preset-base': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/token-dictionary': 1.66.0
+      '@bamboocss/types': 1.66.0
       '@clack/prompts': 0.11.0
       cac: 6.7.14
     transitivePeerDependencies:
@@ -3783,39 +3783,39 @@ snapshots:
       - '@astrojs/compiler-rs'
       - svelte
 
-  '@bamboocss/generator@1.64.11':
+  '@bamboocss/generator@1.66.0':
     dependencies:
-      '@bamboocss/core': 1.64.11
-      '@bamboocss/is-valid-prop': 1.64.11
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/token-dictionary': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/core': 1.66.0
+      '@bamboocss/is-valid-prop': 1.66.0
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/token-dictionary': 1.66.0
+      '@bamboocss/types': 1.66.0
       javascript-stringify: 2.1.0
       outdent: 0.8.0
       pluralize: 8.0.0
       postcss: 8.5.26
       ts-pattern: 5.9.0
 
-  '@bamboocss/is-valid-prop@1.64.11': {}
+  '@bamboocss/is-valid-prop@1.66.0': {}
 
-  '@bamboocss/logger@1.64.11':
+  '@bamboocss/logger@1.66.0':
     dependencies:
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/types': 1.66.0
       kleur: 4.1.5
 
-  '@bamboocss/node@1.64.11':
+  '@bamboocss/node@1.66.0':
     dependencies:
-      '@bamboocss/config': 1.64.11
-      '@bamboocss/core': 1.64.11
-      '@bamboocss/generator': 1.64.11
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/plugin-svelte': 1.64.11
-      '@bamboocss/plugin-vue': 1.64.11
-      '@bamboocss/reporter': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/token-dictionary': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/config': 1.66.0
+      '@bamboocss/core': 1.66.0
+      '@bamboocss/generator': 1.66.0
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/plugin-svelte': 1.66.0
+      '@bamboocss/plugin-vue': 1.66.0
+      '@bamboocss/reporter': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/token-dictionary': 1.66.0
+      '@bamboocss/types': 1.66.0
       chokidar: 5.0.0
       fast-glob: 3.3.3
       lodash.merge: 4.6.2
@@ -3831,59 +3831,59 @@ snapshots:
     transitivePeerDependencies:
       - svelte
 
-  '@bamboocss/plugin-svelte@1.64.11':
+  '@bamboocss/plugin-svelte@1.66.0':
     dependencies:
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/types': 1.66.0
 
-  '@bamboocss/plugin-vue@1.64.11':
+  '@bamboocss/plugin-vue@1.66.0':
     dependencies:
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/types': 1.66.0
       '@vue/compiler-sfc': 3.5.41
 
-  '@bamboocss/preset-bamboo@1.64.11':
+  '@bamboocss/preset-bamboo@1.66.0':
     dependencies:
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/types': 1.66.0
 
-  '@bamboocss/preset-base@1.64.11':
+  '@bamboocss/preset-base@1.66.0':
     dependencies:
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/types': 1.66.0
 
-  '@bamboocss/reporter@1.64.11':
+  '@bamboocss/reporter@1.66.0':
     dependencies:
-      '@bamboocss/core': 1.64.11
-      '@bamboocss/generator': 1.64.11
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/core': 1.66.0
+      '@bamboocss/generator': 1.66.0
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/types': 1.66.0
       table: 6.9.0
       wordwrapjs: 5.1.1
 
-  '@bamboocss/shared@1.64.11': {}
+  '@bamboocss/shared@1.66.0': {}
 
-  '@bamboocss/token-dictionary@1.64.11':
+  '@bamboocss/token-dictionary@1.66.0':
     dependencies:
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/types': 1.66.0
       picomatch: 4.0.5
       ts-pattern: 5.9.0
 
-  '@bamboocss/types@1.64.11': {}
+  '@bamboocss/types@1.66.0': {}
 
-  '@bamboocss/vite@1.64.11(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@bamboocss/vite@1.66.0(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@bamboocss/config': 1.64.11
-      '@bamboocss/core': 1.64.11
-      '@bamboocss/logger': 1.64.11
-      '@bamboocss/node': 1.64.11
-      '@bamboocss/shared': 1.64.11
-      '@bamboocss/types': 1.64.11
+      '@bamboocss/config': 1.66.0
+      '@bamboocss/core': 1.66.0
+      '@bamboocss/logger': 1.66.0
+      '@bamboocss/node': 1.66.0
+      '@bamboocss/shared': 1.66.0
+      '@bamboocss/types': 1.66.0
       '@jridgewell/gen-mapping': 0.3.13
       magic-string: 0.30.21
       postcss: 8.5.26
       postcss-selector-parser: 7.1.5
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@astrojs/compiler'
       - '@astrojs/compiler-rs'
@@ -4560,12 +4560,12 @@ snapshots:
       - oxlint-tsgolint
       - vite-plus
 
-  '@plumeria/unplugin@22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@plumeria/unplugin@22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@plumeria/compiler': 22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
       '@plumeria/eslint-plugin': 22.3.3(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
       '@rollup/pluginutils': 5.5.1
-      unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       zss-engine: 3.2.0
     transitivePeerDependencies:
       - '@emnapi/core'
@@ -4766,7 +4766,7 @@ snapshots:
 
   '@solidjs/signals@2.0.4': {}
 
-  '@solidjs/vite-plugin@3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@solidjs/vite-plugin@3.0.1(@babel/core@7.29.13)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@solidjs/compiler': 2.0.3
@@ -4774,8 +4774,8 @@ snapshots:
       magic-string: 0.30.21
       merge-anything: 5.1.7
       solid-js: 2.0.4
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
-      vitefu: 1.1.3(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vitefu: 1.1.3(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
     optionalDependencies:
       '@babel/core': 7.29.13
 
@@ -4894,7 +4894,7 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -4912,12 +4912,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vanilla-extract/compiler@0.7.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)':
+  '@vanilla-extract/compiler@0.7.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)':
     dependencies:
       '@vanilla-extract/css': 1.21.3(babel-plugin-macros@3.1.0)
       '@vanilla-extract/integration': 8.0.11(babel-plugin-macros@3.1.0)
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
-      vite-node: 6.0.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite-node: 6.0.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -4980,11 +4980,11 @@ snapshots:
     dependencies:
       '@vanilla-extract/css': 1.21.3(babel-plugin-macros@3.1.0)
 
-  '@vanilla-extract/vite-plugin@5.2.6(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@vanilla-extract/vite-plugin@5.2.6(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
-      '@vanilla-extract/compiler': 0.7.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      '@vanilla-extract/compiler': 0.7.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
       '@vanilla-extract/integration': 8.0.11(babel-plugin-macros@3.1.0)
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -5001,10 +5001,10 @@ snapshots:
       - tsx
       - yaml
 
-  '@vitejs/plugin-react@6.3.0(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@vitejs/plugin-react@6.3.0(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
 
   '@vue/compiler-core@3.5.41':
     dependencies:
@@ -5038,18 +5038,18 @@ snapshots:
 
   '@vue/shared@3.5.41': {}
 
-  '@yak/react@10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@yak/react@10.2.0(react@19.3.1)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@babel/parser': 8.1.3
       '@swc/core': 1.16.22
       '@yak/swc': 10.2.0
     optionalDependencies:
       react: 19.3.1
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  '@yak/solid@0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@yak/solid@0.6.1(patch_hash=02715239d8af812de2f58c1212c2368f2630a4850f42715ef9a110d99596b40f)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@babel/parser': 8.1.3
       '@solidjs/web': 2.0.4(solid-js@2.0.4)
@@ -5057,7 +5057,7 @@ snapshots:
       '@yak/swc': 10.2.1
       solid-js: 2.0.4
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -5429,7 +5429,7 @@ snapshots:
 
   eval@0.1.8:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       require-like: 0.1.2
 
   fast-deep-equal@3.1.3: {}
@@ -6388,7 +6388,7 @@ snapshots:
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
 
-  unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
+  unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -6397,7 +6397,7 @@ snapshots:
     optionalDependencies:
       esbuild: 0.28.2
       rolldown: 1.2.19
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
 
   update-browserslist-db@1.3.4(browserslist@4.28.7):
     dependencies:
@@ -6423,13 +6423,13 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite-node@6.0.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15):
+  vite-node@6.0.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15):
     dependencies:
       cac: 7.1.1
       es-module-lexer: 2.3.2
       obug: 2.2.1
       pathe: 2.0.3
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -6444,7 +6444,7 @@ snapshots:
       - tsx
       - yaml
 
-  vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15):
+  vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -6452,15 +6452,15 @@ snapshots:
       rolldown: 1.2.19
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       esbuild: 0.28.2
       fsevents: 2.3.3
       jiti: 1.21.7
       tsx: 4.23.15
 
-  vitefu@1.1.3(vite@8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
+  vitefu@1.1.3(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.11)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
 
   webdriver-bidi-protocol@0.4.2: {}
 

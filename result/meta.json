@@ -1,8 +1,8 @@
 {
   "host": "AMD EPYC 9845 160-Core Processor (x64)",
   "node": "v24.21.0",
-  "timestamp": "2026-11-30T21:17:16.531Z",
-  "gitSha": "ab04987",
+  "timestamp": "2026-12-04T05:41:34.173Z",
+  "gitSha": "ba85c31",
   "techs": [
     "bamboo",
     "bamboo-solid",
@@ -54,7 +54,7 @@
       },
       "library": {
         "name": "@bamboocss/dev",
-        "version": "1.64.11"
+        "version": "1.66.0"
       }
     },
     "bamboo-solid": {
@@ -64,7 +64,7 @@
       },
       "library": {
         "name": "@bamboocss/dev",
-        "version": "1.64.11"
+        "version": "1.66.0"
       }
     },
     "cn": {
