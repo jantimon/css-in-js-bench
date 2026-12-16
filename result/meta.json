@@ -1,8 +1,8 @@
 {
   "host": "AMD EPYC 9845 160-Core Processor (x64)",
   "node": "v24.21.0",
-  "timestamp": "2026-12-04T05:41:34.173Z",
-  "gitSha": "ba85c31",
+  "timestamp": "2026-12-16T00:34:25.567Z",
+  "gitSha": "afc0080",
   "techs": [
     "bamboo",
     "bamboo-solid",
@@ -22,12 +22,16 @@
     "stylex-solid",
     "tailwind-merge",
     "vanilla",
+    "vanilla-extract",
+    "vanilla-extract-sprinkles",
     "vanilla-solid",
     "yak-react",
     "yak-react-css",
     "yak-react-css-nofold",
     "yak-react-nofold",
     "yak-solid",
+    "yak-solid-css",
+    "yak-solid-css-nofold",
     "yak-solid-nofold"
   ],
   "cases": [
@@ -54,7 +58,7 @@
       },
       "library": {
         "name": "@bamboocss/dev",
-        "version": "1.66.0"
+        "version": "1.67.6"
       }
     },
     "bamboo-solid": {
@@ -64,7 +68,7 @@
       },
       "library": {
         "name": "@bamboocss/dev",
-        "version": "1.66.0"
+        "version": "1.67.6"
       }
     },
     "cn": {
@@ -280,6 +284,46 @@
       }
     },
     "yak-solid-nofold": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@yak/solid",
+        "version": "0.6.1"
+      }
+    },
+    "vanilla-extract": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@vanilla-extract/css",
+        "version": "1.21.3"
+      }
+    },
+    "vanilla-extract-sprinkles": {
+      "framework": {
+        "name": "React",
+        "version": "19.3.1"
+      },
+      "library": {
+        "name": "@vanilla-extract/sprinkles",
+        "version": "1.7.1"
+      }
+    },
+    "yak-solid-css": {
+      "framework": {
+        "name": "Solid",
+        "version": "2.0.4"
+      },
+      "library": {
+        "name": "@yak/solid",
+        "version": "0.6.1"
+      }
+    },
+    "yak-solid-css-nofold": {
       "framework": {
         "name": "Solid",
         "version": "2.0.4"
