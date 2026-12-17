@@ -18,6 +18,8 @@ const renders = import.meta.glob<{ default: SolidRenderCase }>("./case/*/index.t
 // class (`_z8wXqn7`) standing for its atoms, and adds it beside each atom's selector, in the
 // atom's own rule, while it prunes the sheet. Where that leaves a compound's rules in a cascade
 // sublayer naming no atom, it merges them into one, unless their order there decides a value.
+// An atom whose rule styles another element, as `& > li` does, stays out of the compound: the
+// class string carries it beside the compound.
 function emittedSheet(): string {
   const assets = new URL("./assets/", import.meta.url);
   const sheets = readdirSync(assets).filter((file) => file.endsWith(".css"));
