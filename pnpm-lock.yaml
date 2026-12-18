@@ -69,11 +69,11 @@ importers:
   techs/bamboo:
     dependencies:
       '@bamboocss/dev':
-        specifier: 1.67.12
-        version: 1.67.12
+        specifier: 1.67.13
+        version: 1.67.13
       '@bamboocss/vite':
-        specifier: 1.67.12
-        version: 1.67.12(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 1.67.13
+        version: 1.67.13(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       react:
         specifier: catalog:dev
         version: 19.3.1
@@ -84,11 +84,11 @@ importers:
   techs/bamboo-solid:
     dependencies:
       '@bamboocss/dev':
-        specifier: 1.67.12
-        version: 1.67.12
+        specifier: 1.67.13
+        version: 1.67.13
       '@bamboocss/vite':
-        specifier: 1.67.12
-        version: 1.67.12(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: 1.67.13
+        version: 1.67.13(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       '@solidjs/web':
         specifier: 2.0.4
         version: 2.0.4(solid-js@2.0.4)
@@ -633,33 +633,33 @@ packages:
     resolution: {integrity: sha512-eBREGwDHRPHtdsg44t071GE2KRDEuJrf0J2uT5/qvJPB2+pfPZOKlx93dMZOFkE7QW5G0JWoczySD7a01Jf0iw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@bamboocss/config@1.67.12':
-    resolution: {integrity: sha512-seb1uC2FrUDkVc/ja9YIQQRj0l/jAGsVk0jqgMn8pQ4UUFAwO9I8I2ob7Edz0kJmvsIz6P4GWiGDckbTopJ5oA==}
+  '@bamboocss/config@1.67.13':
+    resolution: {integrity: sha512-ype5EnDpO0j3ny7x4AHKCwOrx9KZClTetSN56M01rKEJCswUHwCAKPQDMtlfS87Yi8zxAMDJMzF1jtYSwolwPg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/core@1.67.12':
-    resolution: {integrity: sha512-Ifw4J4UsjahmgxU24rDXSQWCLPjfbrveVelqMnnEo+cs0edb67cyRZs5L6sj+cLxr/c/2r+L0AB4AeA9v21/NQ==}
+  '@bamboocss/core@1.67.13':
+    resolution: {integrity: sha512-C79xsj40GwzwvD24aldrPiNO8tCwX53LRIyv1pnu1tADaakdJvnffdYhXsGMJeV+KzAQKWJymdrU7utTvd/XOQ==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/dev@1.67.12':
-    resolution: {integrity: sha512-BcYq+iS3jx/16fUDTfzAQJJy1CqXJUWoL2SbbrO3FH1haROVK9xjwIbnpx0RYs/YAt9G8u9LhRzS4+R6P1cuEQ==}
+  '@bamboocss/dev@1.67.13':
+    resolution: {integrity: sha512-z60yecqyxMQFffOFdy7lGlo0lnO4UDIIqTXOvkNhF987kN8Hf0MOE6Ng/A9poJCLZRRdsM+RE5f5rF4t3V6rSg==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@bamboocss/generator@1.67.12':
-    resolution: {integrity: sha512-M3qop7Xwn6AZ37rSbYOJkCLaCk68kk4NVVEx2RdlEJKFGOZN4gZLb1RZRWrWYwXZJMVWuQBqWwvH7BsPIFnHZw==}
+  '@bamboocss/generator@1.67.13':
+    resolution: {integrity: sha512-1E1J8V1M8Yh424CB4QmnHnJepzWXwwysU00mxKFxN9K2WpuOO8xhVCZ47LqQ41ewYVus7SU/obVK2iNPGQP5CQ==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/is-valid-prop@1.67.12':
-    resolution: {integrity: sha512-8ZYZNfFcyAWwiGfNb9SDGadd9HqzV5G2r56olkgETjSp4Glso7bjXNhACy/RgFjidplOQ48KGGT3MXu9km6sgA==}
+  '@bamboocss/is-valid-prop@1.67.13':
+    resolution: {integrity: sha512-dqLzopXmhoIGqR3CsZhIKUOpoO5W2oSQhgBVELQYPAy6Mp4lQcptou+Kw75SmHgLkdeNEEFGuYPfyX1HVmNzEA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/logger@1.67.12':
-    resolution: {integrity: sha512-uMqTN5pI1JiDDp415VDqPwRabe+t8hNzmQ436xjtlhEj6Rxzo1JGXzJSTgoFy8G+AIyla0IlTsRoyoQnFiMCQQ==}
+  '@bamboocss/logger@1.67.13':
+    resolution: {integrity: sha512-iBnMtoW0Cu7+bULBw6QX5YXPKmtKK7D1UjmEs1VTCgoooQoyErLXDMFK+aYl8JW9p6nadq7HF6TuLcOOEzPlYg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/node@1.67.12':
-    resolution: {integrity: sha512-6X/MGVyFCG8oWRjYLSKBMO2o5qra4fKbBXemzHJ35QVxnV+DaZPb72W/Pgt31vFEjyrq0V5BmoK3mggxRp1hew==}
+  '@bamboocss/node@1.67.13':
+    resolution: {integrity: sha512-G9+l5EVJ4ZI+ucE0OEHx/cMz6yBk9/RfwW7jYfUWcDcCfiY6WY+PpjZUzP1qRAGHnSXfwJn4mKVS9Ae3iWBPFg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@astrojs/compiler': '>=2'
@@ -670,8 +670,8 @@ packages:
       '@astrojs/compiler-rs':
         optional: true
 
-  '@bamboocss/plugin-svelte@1.67.12':
-    resolution: {integrity: sha512-3xSEOtxKRQ3Df5fBWLDfdPfiTq6QV95gm1EfpMkUAQ3751MqUrwcE6v52L/BDHcKE3z7VV9vErTREviy+pm+Rw==}
+  '@bamboocss/plugin-svelte@1.67.13':
+    resolution: {integrity: sha512-VIMChDkJZWEwDcLZ708jOfIMnemd5BAoJ63uQkKApYcdc6asxSOTA9hyP1lSERH55vvAmIWURBt1K3uVgWYbcg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       svelte: '>=5'
@@ -679,36 +679,36 @@ packages:
       svelte:
         optional: true
 
-  '@bamboocss/plugin-vue@1.67.12':
-    resolution: {integrity: sha512-JfwDecv4P/PK62+8wWU/3GbJ1lw7zUb1mQCmSNFKAHzoQ4I2Rg/BYOBQaNR1qiXRkW9QERLXQOqKBbGtX5r+8g==}
+  '@bamboocss/plugin-vue@1.67.13':
+    resolution: {integrity: sha512-O4phNp4j0qnjiLH/0E0yGUyrTcVybbV0svwwmymkEOVS0mFvqnDi7URa6tosy11KI1Lr564add4gHZ1JMNY13A==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/preset-bamboo@1.67.12':
-    resolution: {integrity: sha512-/vO1DiRz1R39PaS0FMjo78KYeT+hgWFRvcdgTk41QD9xZqsXpoLB8NUfGaI/6/s319ZRoVvQNdYRp16rCIwVLg==}
+  '@bamboocss/preset-bamboo@1.67.13':
+    resolution: {integrity: sha512-m/VQ/PGVZgq4PTswyFiJZxWI8YWrg321jcbxBMJWNAQlC765r2AzrvQg5BfbJ17Ovfgj6Ex4m2dg8+kpgKHrEw==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/preset-base@1.67.12':
-    resolution: {integrity: sha512-tgqKzaCoQu88drKFri0EW1qAkM/qKPMzzRilgMi/jULFEbhxsreiQlLuGfL9Z4Jstkhf02G+SFWBrEt+eCT5ew==}
+  '@bamboocss/preset-base@1.67.13':
+    resolution: {integrity: sha512-RtlJdyZfkNGQbSlImW4ERQ8xBH0jMon8meK3D/ax7ljY9aTsVIv8XvW8X3pVwMk4iVR+bmJMrLxOhxYHQ6wWRg==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/reporter@1.67.12':
-    resolution: {integrity: sha512-T/ucqHWSoIrhRYGpiJRYhUZ/DmLCXzF4fy+HaJx5Wtyopx6xLdaL6vQ1nxG6pOLVP7rh3qpqNN7xgyfQTx2d9g==}
+  '@bamboocss/reporter@1.67.13':
+    resolution: {integrity: sha512-Y9ftq1lNLJPO6WBCtBcPuEtcieJ67GLrQGTd946CXWeOOKjoiHJR7EYa9+Po27tdWicDDiolw9hU2VvJuaGf/A==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/shared@1.67.12':
-    resolution: {integrity: sha512-K882hc+RhpPcpYuCP/sZD1P0DhF7VSNXeJ628ymvtUjBJDgd3CBSvAtO7nWl36+y8StarInIlHkEM8kMur4Bzw==}
+  '@bamboocss/shared@1.67.13':
+    resolution: {integrity: sha512-dEO+us1G0XBvhy23leIpRwIW1h8nKGgddxTSxgFScvOcgw8S3IaP5oncZ261vVC4XTzBIH2Zw/LRHwa7MqhGwA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/token-dictionary@1.67.12':
-    resolution: {integrity: sha512-yA7KD4x+PsNl3exwWKekD5Xvz4/TdB40pQ2L/SxJu9MHJCLGl8UqpVPncZW/sbS8d0nRCBAXG1j0Zk68AN/OSw==}
+  '@bamboocss/token-dictionary@1.67.13':
+    resolution: {integrity: sha512-sCdFrKQdssaxpuA1fAJrOSr0oXdqwV8eDv/qq8hgWNvwMqhCi8JcJHlmv2IwP4Ef8xQGaF6YbBAwdf5n4c9fsA==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/types@1.67.12':
-    resolution: {integrity: sha512-koDvbrGPIFmG33tJIY4nA8BCVDJMYZ/6BYohZ/aEpm248GBotfkTo+/JWSgR1RUl363/d9JVVDvYI+Hqbe2GJQ==}
+  '@bamboocss/types@1.67.13':
+    resolution: {integrity: sha512-UEauq4Jg0kpAcbZQmaetL80Dix4m/FfpNYrSslzUL0SPlCb9Ygq0oQbgchTiOAEaZM2L5Qe7coCDsVvctacCoQ==}
     engines: {node: '>=22.12.0'}
 
-  '@bamboocss/vite@1.67.12':
-    resolution: {integrity: sha512-U7Gr8X4fmrBwCjjTwbeOrE1UpNl9z02+RY7fgwx09poQ+5JGQ40nCshmxUiPxFjtQQkDIRmI3jI72fLgfYg+/w==}
+  '@bamboocss/vite@1.67.13':
+    resolution: {integrity: sha512-fnmigFnq/e44kiQFdQeV2LGX+JKe03seI4L1txzlKzFQ6lNM18rPFs73g/dViKhm0FUZ/4/4psweLRoa2+YrbQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       vite: '>=5'
@@ -3764,25 +3764,25 @@ snapshots:
       '@babel/helper-string-parser': 8.1.3
       '@babel/helper-validator-identifier': 8.0.6
 
-  '@bamboocss/config@1.67.12':
+  '@bamboocss/config@1.67.13':
     dependencies:
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/preset-bamboo': 1.67.12
-      '@bamboocss/preset-base': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/preset-bamboo': 1.67.13
+      '@bamboocss/preset-base': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/types': 1.67.13
       esbuild: 0.27.7
       escalade: 3.2.0
       get-tsconfig: 4.13.0
       microdiff: 1.5.0
 
-  '@bamboocss/core@1.67.12':
+  '@bamboocss/core@1.67.13':
     dependencies:
-      '@bamboocss/is-valid-prop': 1.67.12
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/token-dictionary': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/is-valid-prop': 1.67.13
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/token-dictionary': 1.67.13
+      '@bamboocss/types': 1.67.13
       css-tree: 3.2.1
       lodash.merge: 4.6.2
       outdent: 0.8.0
@@ -3793,14 +3793,14 @@ snapshots:
       postcss-selector-parser: 7.1.5
       ts-pattern: 5.9.0
 
-  '@bamboocss/dev@1.67.12':
+  '@bamboocss/dev@1.67.13':
     dependencies:
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/node': 1.67.12
-      '@bamboocss/preset-bamboo': 1.67.12
-      '@bamboocss/preset-base': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/node': 1.67.13
+      '@bamboocss/preset-bamboo': 1.67.13
+      '@bamboocss/preset-base': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/types': 1.67.13
       '@clack/prompts': 0.11.0
       cac: 6.7.14
     transitivePeerDependencies:
@@ -3808,38 +3808,38 @@ snapshots:
       - '@astrojs/compiler-rs'
       - svelte
 
-  '@bamboocss/generator@1.67.12':
+  '@bamboocss/generator@1.67.13':
     dependencies:
-      '@bamboocss/core': 1.67.12
-      '@bamboocss/is-valid-prop': 1.67.12
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/token-dictionary': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/core': 1.67.13
+      '@bamboocss/is-valid-prop': 1.67.13
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/token-dictionary': 1.67.13
+      '@bamboocss/types': 1.67.13
       javascript-stringify: 2.1.0
       outdent: 0.8.0
       pluralize: 8.0.0
       postcss: 8.5.26
       ts-pattern: 5.9.0
 
-  '@bamboocss/is-valid-prop@1.67.12': {}
+  '@bamboocss/is-valid-prop@1.67.13': {}
 
-  '@bamboocss/logger@1.67.12':
+  '@bamboocss/logger@1.67.13':
     dependencies:
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/types': 1.67.13
       kleur: 4.1.5
 
-  '@bamboocss/node@1.67.12':
+  '@bamboocss/node@1.67.13':
     dependencies:
-      '@bamboocss/config': 1.67.12
-      '@bamboocss/core': 1.67.12
-      '@bamboocss/generator': 1.67.12
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/plugin-svelte': 1.67.12
-      '@bamboocss/plugin-vue': 1.67.12
-      '@bamboocss/reporter': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/config': 1.67.13
+      '@bamboocss/core': 1.67.13
+      '@bamboocss/generator': 1.67.13
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/plugin-svelte': 1.67.13
+      '@bamboocss/plugin-vue': 1.67.13
+      '@bamboocss/reporter': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/types': 1.67.13
       chokidar: 5.0.0
       fast-glob: 3.3.3
       look-it-up: 2.1.0
@@ -3852,54 +3852,54 @@ snapshots:
     transitivePeerDependencies:
       - svelte
 
-  '@bamboocss/plugin-svelte@1.67.12':
+  '@bamboocss/plugin-svelte@1.67.13':
     dependencies:
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/types': 1.67.13
 
-  '@bamboocss/plugin-vue@1.67.12':
+  '@bamboocss/plugin-vue@1.67.13':
     dependencies:
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/types': 1.67.13
       '@vue/compiler-sfc': 3.5.41
 
-  '@bamboocss/preset-bamboo@1.67.12':
+  '@bamboocss/preset-bamboo@1.67.13':
     dependencies:
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/types': 1.67.13
 
-  '@bamboocss/preset-base@1.67.12':
+  '@bamboocss/preset-base@1.67.13':
     dependencies:
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/types': 1.67.13
 
-  '@bamboocss/reporter@1.67.12':
+  '@bamboocss/reporter@1.67.13':
     dependencies:
-      '@bamboocss/core': 1.67.12
-      '@bamboocss/generator': 1.67.12
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/core': 1.67.13
+      '@bamboocss/generator': 1.67.13
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/types': 1.67.13
       table: 6.9.0
       wordwrapjs: 5.1.1
 
-  '@bamboocss/shared@1.67.12': {}
+  '@bamboocss/shared@1.67.13': {}
 
-  '@bamboocss/token-dictionary@1.67.12':
+  '@bamboocss/token-dictionary@1.67.13':
     dependencies:
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/types': 1.67.13
       picomatch: 4.0.5
       ts-pattern: 5.9.0
 
-  '@bamboocss/types@1.67.12': {}
+  '@bamboocss/types@1.67.13': {}
 
-  '@bamboocss/vite@1.67.12(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@bamboocss/vite@1.67.13(vite@8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@bamboocss/config': 1.67.12
-      '@bamboocss/core': 1.67.12
-      '@bamboocss/logger': 1.67.12
-      '@bamboocss/node': 1.67.12
-      '@bamboocss/shared': 1.67.12
-      '@bamboocss/types': 1.67.12
+      '@bamboocss/config': 1.67.13
+      '@bamboocss/core': 1.67.13
+      '@bamboocss/logger': 1.67.13
+      '@bamboocss/node': 1.67.13
+      '@bamboocss/shared': 1.67.13
+      '@bamboocss/types': 1.67.13
       '@jridgewell/gen-mapping': 0.3.13
       magic-string: 0.30.21
       postcss: 8.5.26
