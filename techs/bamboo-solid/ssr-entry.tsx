@@ -18,7 +18,8 @@ const renders = import.meta.glob<{ default: SolidRenderCase }>("./case/*/index.t
 // class (`_z8wXqn7`) standing for its atoms, and adds it beside each atom's selector, in the
 // atom's own rule, while it prunes the sheet. Where that leaves a compound's rules in a cascade
 // sublayer naming no atom, it merges them into one, unless their order there decides a value.
-// A `bamboo cssgen` sheet holds the atoms alone.
+// An atom whose rule styles another element, as `& > li` does, stays out of the compound: the
+// class string carries it beside the compound.
 function emittedSheet(): string {
   const assets = new URL("./assets/", import.meta.url);
   const sheets = readdirSync(assets).filter((file) => file.endsWith(".css"));
@@ -162,8 +163,8 @@ function cssFor(html: string): string {
     }
   // Each rule a class of this render reaches, once and in sheet order, with only the selectors
   // naming one: an atom's rule also lists every compound class standing for that atom, most of
-  // them other renders'. (A selector repeating a class writes it as `:is(._atom,._compound)`, so
-  // naming any used class is enough.)
+  // them other renders'. (A selector repeating a class, `._atom._atom`, has one beside it for each
+  // compound, `._compound._compound`, so naming any used class is enough.)
   let css = "";
   for (const rule of rules()) {
     const kept = rule.selectors.filter((s) => s.classes.some((c) => used.has(c)));
